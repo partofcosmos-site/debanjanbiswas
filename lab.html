@@ -237,9 +237,9 @@
             </p>
             <div class="math-block" style="font-size: 0.75rem; line-height: 1.4;">
               // 1. Position step<br>
-              x_new = x + v * dt + 0.5 * a * dt²<br><br>
+              x_new = x + v * dt + 0.5 * a * dtÂ²<br><br>
               // 2. Acceleration step (gravitational field)<br>
-              a_new = G * M_sun / r_new²<br><br>
+              a_new = G * M_sun / r_newÂ²<br><br>
               // 3. Velocity step using average acceleration<br>
               v_new = v + 0.5 * (a + a_new) * dt
             </div>
@@ -266,7 +266,7 @@
   <!-- Footer Layout -->
   <footer>
     <div class="footer-content">
-      <p class="copyright">© <span id="year-placeholder">2026</span> Debanjan Biswas. All rights reserved.</p>
+      <p class="copyright">Â© <span id="year-placeholder">2026</span> Debanjan Biswas. All rights reserved.</p>
       <p class="title-meta">Full Stack Developer &amp; Physics Aspirant</p>
     </div>
   </footer>
@@ -275,5 +275,6 @@
   <script>
     document.getElementById("year-placeholder").textContent = new Date().getFullYear();
   </script>
+  <script type="module" src="/cosmos-rambler/rambler-widget.js" data-ws="wss://cosmos-rambler.partofcosmmos.workers.dev/ws/rambler" data-fallback-url="https://dualplane-groq-dict.partofcosmmos.workers.dev" data-dictionary="Savantix,PartOfCosmos,Debanjan Biswas,DualPlane,Whisperian,Cosmos Rambler" data-lang="en-IN"></script>
 </body>
 </html>
