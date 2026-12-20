@@ -1,102 +1,88 @@
 \documentclass[10pt,letterpaper]{article}
 \usepackage[utf8]{inputenc}
-\usepackage[margin=0.45in]{geometry}
+\usepackage[margin=0.5in]{geometry}
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage{hyperref}
 \usepackage{xcolor}
 
-\definecolor{primaryColor}{RGB}{15, 23, 42}
-\definecolor{linkColor}{RGB}{2, 132, 199}
+\definecolor{ink}{RGB}{20, 20, 19}
+\definecolor{accent}{RGB}{234, 88, 12}
 
 \hypersetup{
     colorlinks=true,
-    linkcolor=primaryColor,
-    urlcolor=linkColor
+    linkcolor=ink,
+    urlcolor=accent
 }
 
 \urlstyle{same}
-
-\titleformat{\section}{\large\bfseries\color{primaryColor}}{}{0em}{}[\titlerule]
-\titlespacing*{\section}{0pt}{9pt}{4pt}
+\titleformat{\section}{\large\bfseries\color{ink}}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{4pt}
 \setlist[itemize]{noitemsep, topsep=2pt, leftmargin=12pt, label=$\cdot$}
 
 \begin{document}
 
 \begin{center}
-    {\Huge \bfseries \color{primaryColor} Debanjan Biswas} \\ \vspace{3pt}
-    {\large Class 11 Student \,$\cdot$\, Robotics / Physical AI \& Multi-Agent AI Systems} \\ \vspace{4pt}
+    {\Huge \bfseries \color{ink} Debanjan Biswas} \\ \vspace{3pt}
+    {\large High School Student \,$\cdot$\, Robotics, Physics \& Open-Source Software} \\ \vspace{4pt}
     \small
-    Nadia, West Bengal, India \,$\cdot$\,
+    West Bengal, India \,$\cdot$\,
     \href{mailto:partofcosmmos@gmail.com}{partofcosmmos@gmail.com} \,$\cdot$\,
     \href{https://debanjanbiswas.pages.dev}{debanjanbiswas.pages.dev} \,$\cdot$\,
     \href{https://github.com/partofcosmos-site}{github.com/partofcosmos-site} \,$\cdot$\,
     \href{https://www.linkedin.com/in/debanjan00/}{linkedin.com/in/debanjan00}
 \end{center}
 
-\section{Profile \& Research Focus}
-Class 11 science student at The Bandhan School, Aranghata (CBSE) focusing on embedded systems in Physical AI, mechatronics, and multi-agent AI tooling. Experienced in building hardware-in-the-loop robotics prototypes, lunar ephemeris navigation software, cross-device MCP servers, and open-source web applications designed to run on zero-cost or low-cost infrastructure.
+\section{Focus}
+Class 11 science student working across embedded mechatronics, computational physics, and lightweight web software. Interested in systems where physical hardware, numerical modeling, and clean software interfaces meet.
 
-\section{Education \& Verified Records}
-\noindent
-\textbf{The Bandhan School, Aranghata (CBSE)} \hfill Expected Graduation: 2028 \\
-\textit{Class 11 (Physics, Chemistry, Mathematics, Computer Science)} \hfill Nadia, West Bengal, India
-\begin{itemize}
-    \item \textbf{WBBSE Madhyamik (Feb 2026):} 643 / 700 (91.86\%); Class 10 MP Test: 88.42\%; Class 9 Final: 90.86\%.
-    \item \textbf{EF SET English Certificate:} 66 / 100 (C1 Advanced).
-    \item \textbf{NMMS Scholar (2023):} National Means-cum-Merit Scholarship recipient, Government of India.
-\end{itemize}
-
-\section{Research \& Engineering Experience}
+\section{Research \& Engineering}
 \noindent
 \textbf{IIT Kharagpur KRITI RISE / i-KITES} \hfill May -- June 2026 \\
-\textit{Residential Summer Program Participant (+ PRAVAH Science Fair)} \hfill IIT Kharagpur, India
+\textit{Residential Summer Program Participant (+ PRAVAH Science Fair)}
 \begin{itemize}
-    \item Trained in mechatronics, Arduino circuit design, and sensor integration during a six-week residential cohort.
-    \item Built an autonomous ultrasonic-sensor robot prototype with a five-member squad and presented the system at PRAVAH.
+    \item Completed six-week residential training in mechatronics, Arduino circuit design, and sensor integration.
+    \item Built an autonomous ultrasonic-sensor robot prototype with a five-member team and presented at PRAVAH.
 \end{itemize}
 
 \vspace{5pt}
 \noindent
-\textbf{SHADOWLINE 4.0 --- Lunar South-Pole Illumination Navigator} \hfill November 2026 \\
-\textit{Project Lead, NASA Space Apps Challenge 2026} \hfill Remote
+\textbf{SHADOWLINE 4.0 --- Lunar South-Pole Navigator} \hfill November 2026 \\
+\textit{Project Lead, NASA Space Apps Challenge 2026}
 \begin{itemize}
-    \item Built a Lunar South-Pole illumination and landing-site decision-sensitivity navigator backed by JPL Horizons DE440 ephemeris data.
-    \item Authored accompanying technical paper and defense deck evaluating solar elevation windows and terrain risk tradeoffs.
+    \item Designed a Lunar South-Pole illumination and landing-site decision-sensitivity tool backed by JPL Horizons DE440 ephemeris data.
+    \item Authored technical documentation analyzing solar elevation windows and terrain shadowing tradeoffs.
 \end{itemize}
 
 \vspace{5pt}
 \noindent
 \textbf{Hybrid BCI-Controlled Prosthetic Bionic Arm} \hfill October -- November 2026 \\
-\textit{Student Researcher, NYAS Junior Academy (BrainTech)} \hfill Remote
+\textit{Student Researcher, NYAS Junior Academy}
 \begin{itemize}
-    \item Investigated affordable hybrid EEG-EMG signal fusion, muscle-biology modeling, embedded actuation, and FEA structural optimization for a 3D prosthetic arm prototype.
+    \item Explored affordable hybrid EEG-EMG sensing concepts, muscle-mechanics modeling, embedded actuation, and FEA structural optimization for a 3D prosthetic arm prototype.
 \end{itemize}
 
 \vspace{5pt}
 \noindent
-\textbf{Unified DualPlane Hub \& Part of Cosmos} \hfill 2025 -- Present \\
-\textit{Independent Systems \& Open-Source Engineering} \hfill Remote
+\textbf{Part of Cosmos \& Open Student Software} \hfill 2025 -- Present \\
+\textit{Creator \& Maintainer}
 \begin{itemize}
-    \item Engineered a Windows 11 and Android FastMCP orchestration stack with local SQLite FTS5 indexing, Ghost Virtual Display, custom MV3 browser extensions, and Cloudflare Worker gateways.
-    \item Built and deployed student web tools including Savantix (\href{https://savantix.pages.dev}{savantix.pages.dev}), Part of Cosmos (\href{https://partofcosmos.pages.dev}{partofcosmos.pages.dev}), Cosmos Rambler voice widget, and Yuma Omni Android audio app.
-    \item Authored and published \textit{The Olympiad Biologist} (237-page hardcover and paperback on Amazon KDP) and STEM breakdowns on YouTube (\href{https://youtube.com/@part_of_cosmos}{@part\_of\_cosmos}).
+    \item Built and deployed free student web tools including Savantix (\href{https://savantix.pages.dev}{savantix.pages.dev}), Part of Cosmos (\href{https://partofcosmos.pages.dev}{partofcosmos.pages.dev}), and an interactive Newtonian orbital sandbox.
+    \item Authored and typeset \textit{The Olympiad Biologist} series on Amazon KDP and publish physics and engineering videos on YouTube (\href{https://youtube.com/@part_of_cosmos}{@part\_of\_cosmos}).
 \end{itemize}
 
-\section{Honors, Competitions \& Communities}
+\section{Recognition \& Communities}
 \begin{itemize}
-    \item \textbf{GAAC 2026:} Honors \& International Team Rank \#48 Medal (Global Astronomy \& Astrophysics Competition).
-    \item \textbf{Citizen Astronomy:} Astrometrica Pan-STARRS asteroid plate-solving (\texttt{XY25\_p10}).
-    \item \textbf{STEM Participation:} OPhO 2026, Panini Linguistics Olympiad (national test), Indian Space Month Quiz 2026, Great Learning Python Fundamentals.
+    \item \textbf{GAAC 2026:} Honors \& International Team Rank \#48 (Global Astronomy \& Astrophysics Competition).
+    \item \textbf{Citizen Astronomy:} Asteroid plate-solving with Astrometrica on Pan-STARRS datasets.
+    \item \textbf{NMMS Scholar (2023):} National Means-cum-Merit Scholarship recipient, Government of India.
     \item \textbf{Communities:} NSRI Research Community, Synthica Research Community, Hack Club Global Developer Network.
 \end{itemize}
 
-\section{Technical Skills}
+\section{Technical Stack}
 \begin{itemize}
-    \item \textbf{Languages \& Embedded:} Python, C, C++, JavaScript (ES6+), TypeScript, SQL, LaTeX, Arduino / Mechatronics
-    \item \textbf{Web \& Mobile:} HTML5, CSS3, Three.js, Cloudflare Pages \& Workers, Chrome/Edge MV3 Extensions, Android / ADB
-    \item \textbf{AI \& Multi-Agent Systems:} FastMCP, Multi-Agent Tool Orchestration, SQLite FTS5 RAG, Voice Streaming (S3Bidi)
-    \item \textbf{Scientific \& Tooling:} JPL Horizons DE440, Astrometrica, Git / GitHub Actions, Tailscale, Linux / WSL2
+    \item \textbf{Languages \& Hardware:} Python, C, C++, JavaScript, TypeScript, SQL, LaTeX, Arduino / Mechatronics
+    \item \textbf{Web \& Scientific Tools:} HTML5, CSS3, Three.js, Cloudflare Pages \& Workers, JPL Horizons DE440, Astrometrica, Git, Linux
 \end{itemize}
 
 \end{document}

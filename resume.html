@@ -1,30 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="paper">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Resume | Debanjan Biswas</title>
+  <title>CV | Debanjan Biswas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>
+    (function(){
+      var t = localStorage.getItem('db_theme');
+      if (t === 'graphite' || t === 'paper') document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
 </head>
-<body class="resume-body">
+<body class="editorial-page cv-page">
 
-  <div class="print-actions">
-    <a href="index.html" style="color: #cbd5e1; text-decoration: none; font-size: 0.85rem; display: flex; align-items: center; gap: 0.25rem;">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
-      Back to Home
-    </a>
-    <button onclick="window.print()" class="btn-secondary" style="padding: 0.35rem 0.75rem; font-size: 0.8rem; border-radius: 0.375rem; cursor: pointer;">
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 0.25rem; display: inline-block; vertical-align: middle;"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
-      Print / Save PDF
-    </button>
+  <div class="cv-toolbar no-print">
+    <a href="index.html" class="btn-hairline">&larr; Back to Index</a>
+    <button type="button" onclick="window.print()" class="btn-ink">Print / Save PDF</button>
   </div>
 
-  <div class="resume-container">
-    <header class="resume-header">
-      <h1 class="resume-name">Debanjan Biswas</h1>
-      <div class="resume-tagline">Class 11 Student &middot; Robotics / Physical AI &amp; Multi-Agent AI Systems</div>
-      <div class="resume-meta">
-        <span>Nadia, West Bengal, India</span>
+  <article class="cv-sheet">
+    <header class="cv-head">
+      <div>
+        <h1 class="cv-name">Debanjan Biswas</h1>
+        <p class="cv-sub">High School Student &middot; Robotics, Physics &amp; Open-Source Software</p>
+      </div>
+      <div class="cv-contacts">
+        <span>West Bengal, India</span>
         <a href="mailto:partofcosmmos@gmail.com">partofcosmmos@gmail.com</a>
         <a href="https://debanjanbiswas.pages.dev" target="_blank" rel="noreferrer">debanjanbiswas.pages.dev</a>
         <a href="https://github.com/partofcosmos-site" target="_blank" rel="noreferrer">github.com/partofcosmos-site</a>
@@ -32,112 +37,88 @@
       </div>
     </header>
 
-    <main>
-      <section class="resume-section">
-        <h2 class="resume-section-title">Profile &amp; Research Focus</h2>
-        <p style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.6; margin: 0;">
-          Class 11 science student at The Bandhan School, Aranghata (CBSE) focusing on embedded systems in Physical AI, mechatronics, and multi-agent AI tooling. Experienced in building hardware-in-the-loop robotics prototypes, lunar ephemeris navigation software, cross-device MCP servers, and open-source web applications designed to run on zero-cost or low-cost infrastructure.
-        </p>
-      </section>
+    <section class="cv-block">
+      <h2 class="cv-label">01 &mdash; Focus</h2>
+      <p>
+        Class 11 science student working across embedded mechatronics, computational physics, and lightweight web software. Interested in systems where physical hardware, numerical modeling, and clean software interfaces meet.
+      </p>
+    </section>
 
-      <section class="resume-section">
-        <h2 class="resume-section-title">Education &amp; Verified Records</h2>
-        <div class="resume-item">
-          <div class="resume-item-header">
-            <span class="resume-item-title">The Bandhan School, Aranghata (CBSE) &mdash; Class 11 (PCM + CS)</span>
-            <span class="resume-item-date">Expected Graduation: 2028</span>
-          </div>
-          <ul style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.5; margin: 0.35rem 0 0; padding-left: 1.25rem;">
-            <li><strong>WBBSE Madhyamik (Feb 2026):</strong> 643 / 700 (91.86%); Class 10 MP Test: 88.42%; Class 9 Final: 90.86%.</li>
-            <li><strong>EF SET English Certificate:</strong> 66 / 100 (C1 Advanced).</li>
-            <li><strong>NMMS Scholar (2023):</strong> National Means-cum-Merit Scholarship recipient, Government of India.</li>
-          </ul>
+    <section class="cv-block">
+      <h2 class="cv-label">02 &mdash; Research &amp; Engineering</h2>
+
+      <div class="cv-entry">
+        <div class="cv-entry-top">
+          <strong>IIT Kharagpur KRITI RISE / i-KITES</strong>
+          <span class="mono-tag">May &ndash; June 2026</span>
         </div>
-      </section>
-
-      <section class="resume-section">
-        <h2 class="resume-section-title">Research &amp; Engineering Experience</h2>
-
-        <div class="resume-item">
-          <div class="resume-item-header">
-            <span class="resume-item-title">IIT Kharagpur KRITI RISE / i-KITES &mdash; Residential Summer Program</span>
-            <span class="resume-item-date">May &ndash; June 2026</span>
-          </div>
-          <p class="resume-item-desc" style="margin-bottom: 0.4rem; font-style: italic; color: #a5b4fc;">IIT Kharagpur, West Bengal | 6-Week Program + PRAVAH Science Fair</p>
-          <ul style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.5; margin: 0; padding-left: 1.25rem;">
-            <li>Trained in mechatronics, Arduino circuit design, and rapid sensor integration inside a six-week residential research cohort.</li>
-            <li>Built an autonomous ultrasonic-sensor robot prototype with a five-member squad and presented the system at PRAVAH.</li>
-          </ul>
-        </div>
-
-        <div class="resume-item" style="margin-top: 1.25rem;">
-          <div class="resume-item-header">
-            <span class="resume-item-title">SHADOWLINE 4.0 &mdash; Lunar South-Pole Illumination Navigator</span>
-            <span class="resume-item-date">Nov 2026</span>
-          </div>
-          <p class="resume-item-desc" style="margin-bottom: 0.4rem; font-style: italic; color: #a5b4fc;">NASA Space Apps Challenge 2026 | Project Lead</p>
-          <ul style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.5; margin: 0; padding-left: 1.25rem;">
-            <li>Built a Lunar South-Pole illumination and landing-site decision-sensitivity navigator backed by JPL Horizons DE440 ephemeris data.</li>
-            <li>Authored accompanying technical documentation and defense deck evaluating solar elevation windows and terrain risk tradeoffs.</li>
-          </ul>
-        </div>
-
-        <div class="resume-item" style="margin-top: 1.25rem;">
-          <div class="resume-item-header">
-            <span class="resume-item-title">Hybrid BCI-Controlled Prosthetic Bionic Arm</span>
-            <span class="resume-item-date">Oct &ndash; Nov 2026</span>
-          </div>
-          <p class="resume-item-desc" style="margin-bottom: 0.4rem; font-style: italic; color: #a5b4fc;">NYAS Junior Academy | BrainTech Project</p>
-          <ul style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.5; margin: 0; padding-left: 1.25rem;">
-            <li>Investigated affordable hybrid EEG-EMG signal fusion, muscle-biology modeling, embedded actuation, and FEA structural optimization for a 3D prosthetic arm prototype.</li>
-          </ul>
-        </div>
-
-        <div class="resume-item" style="margin-top: 1.25rem;">
-          <div class="resume-item-header">
-            <span class="resume-item-title">Unified DualPlane Hub &amp; Part of Cosmos</span>
-            <span class="resume-item-date">2025 &ndash; Present</span>
-          </div>
-          <p class="resume-item-desc" style="margin-bottom: 0.4rem; font-style: italic; color: #a5b4fc;">Independent Systems &amp; Open-Source Engineering</p>
-          <ul style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.5; margin: 0; padding-left: 1.25rem;">
-            <li>Engineered a Windows 11 and Android FastMCP orchestration stack with local SQLite FTS5 indexing, Ghost Virtual Display, custom MV3 browser extensions, and Cloudflare Worker gateways.</li>
-            <li>Built and deployed student web tools including Savantix (savantix.pages.dev), Part of Cosmos (partofcosmos.pages.dev), Cosmos Rambler voice widget, and Yuma Omni Android audio app.</li>
-            <li>Authored and published <em>The Olympiad Biologist</em> (237-page hardcover and paperback on Amazon KDP) and educational STEM videos on YouTube (@part_of_cosmos).</li>
-          </ul>
-        </div>
-      </section>
-
-      <section class="resume-section">
-        <h2 class="resume-section-title">Honors, Competitions &amp; Communities</h2>
-        <ul style="font-size: 0.85rem; color: #cbd5e1; line-height: 1.55; margin: 0; padding-left: 1.25rem;">
-          <li><strong>GAAC 2026:</strong> Honors &amp; International Team Rank #48 Medal (Global Astronomy &amp; Astrophysics Competition).</li>
-          <li><strong>Citizen Astronomy:</strong> Astrometrica Pan-STARRS asteroid plate-solving (XY25_p10).</li>
-          <li><strong>STEM Participation:</strong> OPhO 2026, Panini Linguistics Olympiad (national test), Indian Space Month Quiz 2026, Great Learning Python Fundamentals.</li>
-          <li><strong>Communities:</strong> NSRI Research Community, Synthica Research Community, and Hack Club Global Developer Network.</li>
+        <div class="cv-entry-role">Residential Summer Program Participant (+ PRAVAH Science Fair)</div>
+        <ul>
+          <li>Completed six-week residential training in mechatronics, Arduino circuit design, and sensor integration.</li>
+          <li>Built an autonomous ultrasonic-sensor robot prototype with a five-member team and presented at PRAVAH.</li>
         </ul>
-      </section>
+      </div>
 
-      <section class="resume-section" style="margin-bottom: 0;">
-        <h2 class="resume-section-title">Technical Skills</h2>
-        <div class="resume-grid-2col" style="margin-bottom: 0.25rem;">
-          <div>
-            <p class="resume-item-title" style="margin-bottom: 0.25rem; font-size: 0.85rem;">Languages &amp; Embedded</p>
-            <p class="resume-item-desc" style="margin-bottom: 0.65rem;">Python, C, C++, JavaScript (ES6+), TypeScript, SQL, LaTeX, Arduino / Mechatronics</p>
-
-            <p class="resume-item-title" style="margin-bottom: 0.25rem; font-size: 0.85rem;">Web &amp; Mobile</p>
-            <p class="resume-item-desc" style="margin-bottom: 0.25rem;">HTML5, CSS3, Three.js, Cloudflare Pages &amp; Workers, Chrome/Edge MV3 Extensions, Android / ADB</p>
-          </div>
-          <div>
-            <p class="resume-item-title" style="margin-bottom: 0.25rem; font-size: 0.85rem;">AI &amp; Multi-Agent Systems</p>
-            <p class="resume-item-desc" style="margin-bottom: 0.65rem;">FastMCP, Multi-Agent Tool Orchestration, SQLite FTS5 RAG, Voice Streaming (S3Bidi)</p>
-
-            <p class="resume-item-title" style="margin-bottom: 0.25rem; font-size: 0.85rem;">Scientific &amp; Tooling</p>
-            <p class="resume-item-desc" style="margin-bottom: 0.25rem;">JPL Horizons DE440, Astrometrica, Git / GitHub Actions, Tailscale, Linux / WSL2</p>
-          </div>
+      <div class="cv-entry">
+        <div class="cv-entry-top">
+          <strong>SHADOWLINE 4.0 &mdash; Lunar South-Pole Navigator</strong>
+          <span class="mono-tag">Nov 2026</span>
         </div>
-      </section>
-    </main>
-  </div>
+        <div class="cv-entry-role">Project Lead, NASA Space Apps Challenge 2026</div>
+        <ul>
+          <li>Designed a Lunar South-Pole illumination and landing-site decision-sensitivity tool backed by JPL Horizons DE440 ephemeris data.</li>
+          <li>Authored technical documentation analyzing solar elevation windows and terrain shadowing tradeoffs.</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-top">
+          <strong>Hybrid BCI-Controlled Prosthetic Bionic Arm</strong>
+          <span class="mono-tag">Oct &ndash; Nov 2026</span>
+        </div>
+        <div class="cv-entry-role">Student Researcher, NYAS Junior Academy</div>
+        <ul>
+          <li>Explored affordable hybrid EEG-EMG sensing concepts, muscle-mechanics modeling, embedded actuation, and FEA structural optimization for a 3D prosthetic arm prototype.</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-top">
+          <strong>Part of Cosmos &amp; Open Student Software</strong>
+          <span class="mono-tag">2025 &ndash; Present</span>
+        </div>
+        <div class="cv-entry-role">Creator &amp; Maintainer</div>
+        <ul>
+          <li>Built and deployed free student web tools including Savantix (savantix.pages.dev), Part of Cosmos (partofcosmos.pages.dev), and an interactive Newtonian orbital sandbox.</li>
+          <li>Authored and typeset <em>The Olympiad Biologist</em> series on Amazon KDP and publish physics and engineering videos on YouTube (@part_of_cosmos).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cv-block">
+      <h2 class="cv-label">03 &mdash; Recognition &amp; Communities</h2>
+      <ul>
+        <li><strong>GAAC 2026:</strong> Honors &amp; International Team Rank #48 (Global Astronomy &amp; Astrophysics Competition).</li>
+        <li><strong>Citizen Astronomy:</strong> Asteroid plate-solving with Astrometrica on Pan-STARRS datasets.</li>
+        <li><strong>NMMS Scholar (2023):</strong> National Means-cum-Merit Scholarship recipient, Government of India.</li>
+        <li><strong>Communities:</strong> NSRI Research Community, Synthica Research Community, Hack Club Global Developer Network.</li>
+      </ul>
+    </section>
+
+    <section class="cv-block">
+      <h2 class="cv-label">04 &mdash; Technical Stack</h2>
+      <div class="cv-skills-grid">
+        <div>
+          <span class="mono-tag">LANGUAGES &amp; HARDWARE</span>
+          <p>Python, C, C++, JavaScript, TypeScript, SQL, LaTeX, Arduino / Mechatronics</p>
+        </div>
+        <div>
+          <span class="mono-tag">WEB &amp; SCIENTIFIC TOOLS</span>
+          <p>HTML5, CSS3, Three.js, Cloudflare Pages &amp; Workers, JPL Horizons DE440, Astrometrica, Git, Linux</p>
+        </div>
+      </div>
+    </section>
+  </article>
 
   <script type="module" src="/cosmos-rambler/rambler-widget.js" data-ws="wss://cosmos-rambler.partofcosmmos.workers.dev/ws/rambler" data-fallback-url="https://dualplane-groq-dict.partofcosmmos.workers.dev" data-lang="en-IN"></script>
 </body>
