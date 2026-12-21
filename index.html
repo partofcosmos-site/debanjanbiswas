@@ -7,7 +7,7 @@
   <meta name="description" content="Debanjan Biswas: high school student in West Bengal working on robotics, physics, and open student software.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>
     (function(){
@@ -20,7 +20,10 @@
 
   <header class="site-header">
     <div class="nav-container">
-      <a href="index.html" class="brand-mark">Debanjan Biswas</a>
+      <a href="index.html" class="brand-mark">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Debanjan Biswas</span>
+      </a>
       <div class="nav-right">
         <nav class="desktop-menu" aria-label="Primary">
           <a href="lab.html" class="nav-link">Orbit Lab</a>
@@ -28,14 +31,20 @@
           <a href="resume.html" class="nav-link">CV</a>
           <a href="contact.html" class="nav-link">Contact</a>
         </nav>
-        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-        </button>
-        <button type="button" class="mobile-toggle" aria-label="Toggle Menu">
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
-            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"></path>
-          </svg>
-        </button>
+        <div class="nav-controls">
+          <button type="button" class="cmd-trigger" id="cmd-open" aria-label="Open command menu">
+            <span>Jump</span>
+            <kbd>Ctrl K</kbd>
+          </button>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </button>
+          <button type="button" class="mobile-toggle" aria-label="Toggle Menu">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+              <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
+          </button>
+        </div>
       </div>
     </div>
     <div class="mobile-menu">
@@ -51,107 +60,220 @@
 
   <main class="page-shell">
 
-    <section class="intro">
-      <h1>Debanjan Biswas</h1>
-      <p>
-        High school student in West Bengal, India. I study physics, build introductory embedded robotics and small scientific web tools, and maintain open study resources under <a href="https://partofcosmos.pages.dev" target="_blank" rel="noreferrer" class="inline-link">Part of Cosmos</a>.
+    <section class="hero">
+      <div class="hero-meta">
+        <span>West Bengal, India</span>
+        <span>&middot;</span>
+        <span id="ist-clock">IST</span>
+      </div>
+      <h1 class="hero-title">
+        Studying physics, building embedded robotics, and making open tools for students.
+      </h1>
+      <p class="hero-lead">
+        I am Debanjan Biswas, a high school student who likes taking physical and software systems apart to see how they behave, then rebuilding simpler versions I can test. I publish study tools and writing under <a href="https://partofcosmos.pages.dev" target="_blank" rel="noreferrer" class="inline-link">Part of Cosmos</a>.
       </p>
-      <p>
-        I like taking mechanical and software systems apart to see how they behave, then building smaller versions I can actually test.
-      </p>
-      <div class="link-row">
-        <a href="resume.html">CV</a>
-        <a href="https://github.com/partofcosmos-site" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="https://youtube.com/@part_of_cosmos" target="_blank" rel="noreferrer">YouTube</a>
-        <a href="https://www.linkedin.com/in/debanjan00/" target="_blank" rel="noreferrer">LinkedIn</a>
-        <a href="https://www.amazon.com/author/partofcosmos" target="_blank" rel="noreferrer">Books</a>
-        <a href="contact.html">Contact</a>
+      <div class="hero-actions">
+        <a href="resume.html" class="action-primary">
+          Read CV
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <div class="action-links">
+          <a href="lab.html" class="action-link">Orbit Lab</a>
+          <a href="https://github.com/partofcosmos-site" target="_blank" rel="noreferrer" class="action-link">GitHub &#8599;</a>
+          <a href="https://youtube.com/@part_of_cosmos" target="_blank" rel="noreferrer" class="action-link">YouTube &#8599;</a>
+          <a href="https://www.linkedin.com/in/debanjan00/" target="_blank" rel="noreferrer" class="action-link">LinkedIn &#8599;</a>
+        </div>
       </div>
     </section>
 
-    <section class="content-section">
-      <h2 class="section-label">Projects</h2>
-      <div class="item-list">
+    <section class="section-block">
+      <div class="section-bar">
+        <h2>Selected Work</h2>
+        <span>2025 &ndash; 2026</span>
+      </div>
 
-        <article class="item-row">
-          <h3 class="item-title">SHADOWLINE 4.0</h3>
-          <span class="item-meta">In development</span>
-          <p class="item-desc">
-            Overview of an ongoing Lunar South-Pole illumination study exploring how grazing solar elevation and terrain elevation uncertainty affect landing-site visibility near the Shackleton-de Gerlache Connecting Ridge. Currently in early development.
-          </p>
-          <div class="item-sublinks">
-            <a href="lab.html">Newtonian Orbit Lab</a>
-            <a href="https://github.com/partofcosmos-site" target="_blank" rel="noreferrer">GitHub</a>
+      <div class="work-grid">
+
+        <!-- Featured: SHADOWLINE 4.0 (Honest Overview, In Development) -->
+        <article class="work-card featured">
+          <div class="card-visual" aria-hidden="true">
+            <svg viewBox="0 0 340 190" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M18 144 C 58 138, 76 92, 114 96 C 148 100, 166 138, 204 134 C 234 130, 254 76, 286 84 C 304 88, 314 114, 326 122" stroke="currentColor" stroke-width="1.4" opacity="0.82"/>
+              <path d="M18 158 C 62 152, 84 114, 120 118 C 154 122, 174 150, 210 146 C 242 142, 260 102, 290 108 C 308 112, 316 130, 326 136" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+              <path d="M18 170 C 70 166, 94 134, 130 138 C 166 142, 184 162, 222 158 C 254 154, 270 124, 298 128 C 312 130, 318 144, 326 148" stroke="currentColor" stroke-width="0.9" opacity="0.16"/>
+              <line x1="16" y1="54" x2="326" y2="96" stroke="var(--accent)" stroke-width="1.2" stroke-dasharray="4 4"/>
+              <line x1="16" y1="74" x2="326" y2="116" stroke="var(--accent)" stroke-width="1" opacity="0.45" stroke-dasharray="4 4"/>
+              <line x1="278" y1="36" x2="278" y2="83" stroke="var(--accent)" stroke-width="1"/>
+              <circle cx="278" cy="83" r="3.5" fill="var(--accent)"/>
+              <text x="196" y="31" fill="currentColor" opacity="0.55" font-family="IBM Plex Mono, monospace" font-size="9.5">89.5S GRAZING HORIZON</text>
+              <text x="18" y="182" fill="currentColor" opacity="0.42" font-family="IBM Plex Mono, monospace" font-size="9">OVERVIEW / CONCEPT SCHEMATIC</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title">SHADOWLINE 4.0</h3>
+              <span class="card-meta dev">In development</span>
+            </div>
+            <p class="card-desc">
+              Ongoing Lunar South-Pole illumination study exploring how grazing solar elevation angles and terrain elevation uncertainty affect landing-site visibility near the Shackleton-de Gerlache Connecting Ridge. Currently in early development.
+            </p>
+            <div class="card-links">
+              <a href="lab.html">Orbit Lab &rarr;</a>
+              <a href="https://github.com/partofcosmos-site" target="_blank" rel="noreferrer">GitHub &rarr;</a>
+            </div>
           </div>
         </article>
 
-        <article class="item-row">
-          <h3 class="item-title">PK13 Autonomous Robot</h3>
-          <span class="item-meta">2026</span>
-          <p class="item-desc">
-            Arduino-based IR line-following and ultrasonic obstacle-avoidance robot built with a five-member team during the six-week residential IIT Kharagpur KRITI RISE / i-KITES summer program and shown at the PRAVAH Science Fair.
-          </p>
-        </article>
-
-        <article class="item-row">
-          <h3 class="item-title">Hybrid BCI Prosthetic Arm Concept</h3>
-          <span class="item-meta">2026</span>
-          <p class="item-desc">
-            Early-stage student design study with the NYAS Junior Academy exploring low-cost hybrid EEG-EMG sensing ideas, tendon-driven mechanics, and basic 3D CAD geometry.
-          </p>
-        </article>
-
-        <article class="item-row">
-          <h3 class="item-title"><a href="https://savantix.pages.dev" target="_blank" rel="noreferrer">Savantix</a> &amp; <a href="https://partofcosmos.pages.dev" target="_blank" rel="noreferrer">Part of Cosmos</a></h3>
-          <span class="item-meta">2025-2026</span>
-          <p class="item-desc">
-            Free, fast student study web apps hosted on Cloudflare Pages, paired with physics and engineering walkthroughs on YouTube.
-          </p>
-          <div class="item-sublinks">
-            <a href="https://savantix.pages.dev" target="_blank" rel="noreferrer">savantix.pages.dev</a>
-            <a href="https://partofcosmos.pages.dev" target="_blank" rel="noreferrer">partofcosmos.pages.dev</a>
-            <a href="https://youtube.com/@part_of_cosmos" target="_blank" rel="noreferrer">@part_of_cosmos</a>
+        <!-- PK13 Autonomous Robot -->
+        <article class="work-card">
+          <div class="card-visual" aria-hidden="true">
+            <svg viewBox="0 0 280 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M114 34 A 34 34 0 0 1 166 34" stroke="var(--accent)" stroke-width="1.2" stroke-dasharray="3 3"/>
+              <path d="M124 44 A 20 20 0 0 1 156 44" stroke="var(--accent)" stroke-width="1.2"/>
+              <rect x="104" y="54" width="72" height="68" rx="8" stroke="currentColor" stroke-width="1.4" opacity="0.85"/>
+              <rect x="92" y="68" width="10" height="34" rx="2" stroke="currentColor" stroke-width="1.2" opacity="0.6"/>
+              <rect x="178" y="68" width="10" height="34" rx="2" stroke="currentColor" stroke-width="1.2" opacity="0.6"/>
+              <circle cx="122" cy="64" r="2.2" fill="currentColor" opacity="0.7"/>
+              <circle cx="140" cy="64" r="2.2" fill="var(--accent)"/>
+              <circle cx="158" cy="64" r="2.2" fill="currentColor" opacity="0.7"/>
+              <path d="M36 132 C 92 132, 114 128, 140 128 C 172 128, 200 136, 244 134" stroke="currentColor" stroke-width="1.1" opacity="0.28"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title">PK13 Autonomous Robot</h3>
+              <span class="card-meta">2026</span>
+            </div>
+            <p class="card-desc">
+              Arduino-based IR line-following and ultrasonic obstacle-avoidance robot built with a five-member team during the six-week residential IIT Kharagpur KRITI RISE / i-KITES summer program and presented at PRAVAH.
+            </p>
+            <div class="card-links">
+              <a href="resume.html">Details in CV &rarr;</a>
+            </div>
           </div>
         </article>
 
-        <article class="item-row">
-          <h3 class="item-title"><a href="https://www.amazon.com/author/partofcosmos" target="_blank" rel="noreferrer">The Olympiad Biologist</a></h3>
-          <span class="item-meta">2025-2026</span>
-          <p class="item-desc">
-            Self-typeset STEM study books published on Amazon KDP (Hardcover, Paperback, and Kindle) covering quantitative biophysics, cellular kinetics, and structured problem solving.
-          </p>
+        <!-- Hybrid BCI Prosthetic Arm -->
+        <article class="work-card">
+          <div class="card-visual" aria-hidden="true">
+            <svg viewBox="0 0 280 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="68" y1="112" x2="122" y2="86" stroke="currentColor" stroke-width="1.5" opacity="0.85"/>
+              <line x1="122" y1="86" x2="174" y2="68" stroke="currentColor" stroke-width="1.5" opacity="0.85"/>
+              <line x1="174" y1="68" x2="218" y2="78" stroke="currentColor" stroke-width="1.5" opacity="0.85"/>
+              <path d="M68 122 L124 96 L176 79 L216 86" stroke="var(--accent)" stroke-width="1.1" stroke-dasharray="3 3"/>
+              <circle cx="68" cy="112" r="5" fill="var(--surface-canvas)" stroke="currentColor" stroke-width="1.4"/>
+              <circle cx="122" cy="86" r="4.5" fill="var(--surface-canvas)" stroke="currentColor" stroke-width="1.4"/>
+              <circle cx="174" cy="68" r="4" fill="var(--surface-canvas)" stroke="var(--accent)" stroke-width="1.4"/>
+              <circle cx="218" cy="78" r="3" fill="currentColor" opacity="0.8"/>
+              <path d="M40 38 L78 38 L86 24 L94 48 L102 32 L110 38 L148 38" stroke="currentColor" stroke-width="1" opacity="0.32"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title">Hybrid BCI Prosthetic Arm</h3>
+              <span class="card-meta">2026 &middot; Concept</span>
+            </div>
+            <p class="card-desc">
+              Early-stage student design study with the NYAS Junior Academy exploring low-cost hybrid EEG-EMG sensing ideas, tendon-driven mechanics, and introductory 3D CAD geometry.
+            </p>
+            <div class="card-links">
+              <a href="resume.html">Overview in CV &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Savantix & Part of Cosmos -->
+        <article class="work-card">
+          <div class="card-visual" aria-hidden="true">
+            <svg viewBox="0 0 280 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="44" y="24" width="192" height="106" rx="8" stroke="currentColor" stroke-width="1.3" opacity="0.82"/>
+              <line x1="44" y1="44" x2="236" y2="44" stroke="currentColor" stroke-width="1" opacity="0.22"/>
+              <circle cx="58" cy="34" r="2.2" fill="currentColor" opacity="0.4"/>
+              <circle cx="67" cy="34" r="2.2" fill="currentColor" opacity="0.4"/>
+              <circle cx="76" cy="34" r="2.2" fill="currentColor" opacity="0.4"/>
+              <rect x="60" y="58" width="76" height="8" rx="2" fill="currentColor" opacity="0.16"/>
+              <rect x="60" y="74" width="156" height="4" rx="2" fill="currentColor" opacity="0.1"/>
+              <rect x="60" y="84" width="128" height="4" rx="2" fill="currentColor" opacity="0.1"/>
+              <rect x="60" y="100" width="46" height="16" rx="4" stroke="var(--accent)" stroke-width="1.1"/>
+              <rect x="114" y="100" width="46" height="16" rx="4" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title">Savantix &amp; Part of Cosmos</h3>
+              <span class="card-meta">2025 &ndash; 2026</span>
+            </div>
+            <p class="card-desc">
+              Free, lightweight student web tools deployed on Cloudflare Pages, paired with physics and engineering walkthroughs on YouTube.
+            </p>
+            <div class="card-links">
+              <a href="https://savantix.pages.dev" target="_blank" rel="noreferrer">Savantix &rarr;</a>
+              <a href="https://partofcosmos.pages.dev" target="_blank" rel="noreferrer">Portal &rarr;</a>
+              <a href="https://youtube.com/@part_of_cosmos" target="_blank" rel="noreferrer">YouTube &rarr;</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- The Olympiad Biologist -->
+        <article class="work-card">
+          <div class="card-visual" aria-hidden="true">
+            <svg viewBox="0 0 280 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="94" y="18" width="92" height="114" rx="4" stroke="currentColor" stroke-width="1.4" opacity="0.85"/>
+              <line x1="108" y1="18" x2="108" y2="132" stroke="currentColor" stroke-width="1" opacity="0.28"/>
+              <line x1="120" y1="42" x2="170" y2="42" stroke="currentColor" stroke-width="1.4" opacity="0.72"/>
+              <line x1="120" y1="52" x2="156" y2="52" stroke="currentColor" stroke-width="1" opacity="0.35"/>
+              <circle cx="147" cy="86" r="14" stroke="var(--accent)" stroke-width="1.1"/>
+              <circle cx="147" cy="86" r="6" stroke="currentColor" stroke-width="1" opacity="0.4"/>
+              <line x1="120" y1="116" x2="152" y2="116" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <div class="card-top">
+              <h3 class="card-title">The Olympiad Biologist</h3>
+              <span class="card-meta">Amazon KDP</span>
+            </div>
+            <p class="card-desc">
+              Self-typeset STEM study volumes published on Amazon KDP (Hardcover, Paperback, and Kindle) focusing on quantitative biophysics, cellular kinetics, and structured problem solving.
+            </p>
+            <div class="card-links">
+              <a href="https://www.amazon.com/author/partofcosmos" target="_blank" rel="noreferrer">Amazon Author &rarr;</a>
+            </div>
+          </div>
         </article>
 
       </div>
     </section>
 
-    <section class="content-section">
-      <h2 class="section-label">Programs &amp; Recognition</h2>
-      <div class="record-list">
-        <div class="record-row">
-          <span class="record-year">2026</span>
-          <div class="record-body">
+    <section class="section-block">
+      <div class="section-bar">
+        <h2>Programs &amp; Recognition</h2>
+        <span>Selected</span>
+      </div>
+      <div class="ledger">
+        <div class="ledger-item">
+          <span class="ledger-year">2026</span>
+          <div class="ledger-content">
             <strong>IIT Kharagpur KRITI RISE / i-KITES</strong>
             <p>Six-week residential summer cohort in mechatronics, Arduino circuits, and sensor-driven robotics.</p>
           </div>
         </div>
-        <div class="record-row">
-          <span class="record-year">2026</span>
-          <div class="record-body">
+        <div class="ledger-item">
+          <span class="ledger-year">2026</span>
+          <div class="ledger-content">
             <strong>GAAC 2026 &amp; Citizen Astronomy</strong>
             <p>Global Astronomy &amp; Astrophysics Competition Honors (International Team #48) and Pan-STARRS asteroid plate-solving in Astrometrica.</p>
           </div>
         </div>
-        <div class="record-row">
-          <span class="record-year">2026</span>
-          <div class="record-body">
+        <div class="ledger-item">
+          <span class="ledger-year">2026</span>
+          <div class="ledger-content">
             <strong>Communities</strong>
             <p>NSRI, Synthica, and Hack Club.</p>
           </div>
         </div>
-        <div class="record-row">
-          <span class="record-year">2023</span>
-          <div class="record-body">
+        <div class="ledger-item">
+          <span class="ledger-year">2023</span>
+          <div class="ledger-content">
             <strong>NMMS Scholar</strong>
             <p>National Means-cum-Merit Scholarship recipient, Government of India.</p>
           </div>
@@ -161,6 +283,28 @@
 
   </main>
 
+  <!-- Command Palette (Ctrl+K / Cmd+K) -->
+  <div class="cmd-backdrop" id="cmd-backdrop" aria-hidden="true">
+    <div class="cmd-dialog" role="dialog" aria-modal="true" aria-label="Quick navigation">
+      <div class="cmd-input-wrap">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" opacity="0.5"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+        <input type="text" id="cmd-input" class="cmd-input" placeholder="Jump to page or action..." autocomplete="off">
+      </div>
+      <div class="cmd-list" id="cmd-list">
+        <button type="button" class="cmd-item" data-href="resume.html"><span>Read CV</span><span>Page</span></button>
+        <button type="button" class="cmd-item" data-href="lab.html"><span>Open Orbit Lab</span><span>Sandbox</span></button>
+        <button type="button" class="cmd-item" data-href="resources.html"><span>Reading &amp; Notes</span><span>Notes</span></button>
+        <button type="button" class="cmd-item" data-href="contact.html"><span>Contact</span><span>Page</span></button>
+        <button type="button" class="cmd-item" data-action="copy-email"><span>Copy email (partofcosmmos@gmail.com)</span><span>Action</span></button>
+        <button type="button" class="cmd-item" data-action="toggle-theme"><span>Switch Light / Dark theme</span><span>Theme</span></button>
+        <button type="button" class="cmd-item" data-ext="https://github.com/partofcosmos-site"><span>GitHub (@partofcosmos-site)</span><span>External</span></button>
+        <button type="button" class="cmd-item" data-ext="https://savantix.pages.dev"><span>Savantix</span><span>External</span></button>
+        <button type="button" class="cmd-item" data-ext="https://youtube.com/@part_of_cosmos"><span>YouTube (@part_of_cosmos)</span><span>External</span></button>
+      </div>
+    </div>
+  </div>
+  <div class="toast" id="toast">Copied to clipboard</div>
+
   <footer class="site-footer">
     <div class="footer-inner">
       <span>&copy; <span id="year-placeholder">2026</span> Debanjan Biswas</span>
@@ -169,6 +313,7 @@
         <a href="resources.html">Reading</a>
         <a href="lounge.html">Lounge</a>
         <a href="resume.html">CV</a>
+        <a href="contact.html">Contact</a>
       </div>
     </div>
   </footer>
@@ -176,16 +321,84 @@
   <script src="app.js"></script>
   <script>
     document.getElementById("year-placeholder").textContent = new Date().getFullYear();
+
     (function() {
-      var root = document.documentElement;
-      var btn = document.getElementById('theme-toggle');
-      if (btn) {
-        btn.addEventListener('click', function() {
-          var next = (root.getAttribute('data-theme') || 'light') === 'light' ? 'dark' : 'light';
-          root.setAttribute('data-theme', next);
-          localStorage.setItem('db_theme', next);
-        });
+      var el = document.getElementById('ist-clock');
+      function tick() {
+        try {
+          var s = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Kolkata', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
+          if (el) el.textContent = s + ' IST';
+        } catch (e) {}
       }
+      tick();
+      setInterval(tick, 30000);
+    })();
+
+    function toggleTheme() {
+      var root = document.documentElement;
+      var next = (root.getAttribute('data-theme') || 'light') === 'light' ? 'dark' : 'light';
+      root.setAttribute('data-theme', next);
+      localStorage.setItem('db_theme', next);
+    }
+    var tBtn = document.getElementById('theme-toggle');
+    if (tBtn) tBtn.addEventListener('click', toggleTheme);
+
+    (function() {
+      var backdrop = document.getElementById('cmd-backdrop');
+      var input = document.getElementById('cmd-input');
+      var openBtn = document.getElementById('cmd-open');
+      var items = Array.prototype.slice.call(document.querySelectorAll('.cmd-item'));
+      var toast = document.getElementById('toast');
+
+      function showToast(msg) {
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.classList.add('show');
+        setTimeout(function() { toast.classList.remove('show'); }, 1800);
+      }
+      function openCmd() {
+        backdrop.classList.add('open');
+        backdrop.setAttribute('aria-hidden', 'false');
+        input.value = '';
+        items.forEach(function(i) { i.style.display = 'flex'; });
+        setTimeout(function() { input.focus(); }, 20);
+      }
+      function closeCmd() {
+        backdrop.classList.remove('open');
+        backdrop.setAttribute('aria-hidden', 'true');
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openCmd);
+      backdrop.addEventListener('click', function(e) { if (e.target === backdrop) closeCmd(); });
+      document.addEventListener('keydown', function(e) {
+        if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault();
+          backdrop.classList.contains('open') ? closeCmd() : openCmd();
+        } else if (e.key === 'Escape' && backdrop.classList.contains('open')) {
+          closeCmd();
+        }
+      });
+      input.addEventListener('input', function() {
+        var q = input.value.trim().toLowerCase();
+        items.forEach(function(i) {
+          i.style.display = i.textContent.toLowerCase().indexOf(q) !== -1 ? 'flex' : 'none';
+        });
+      });
+      items.forEach(function(i) {
+        i.addEventListener('click', function() {
+          var href = i.getAttribute('data-href');
+          var ext = i.getAttribute('data-ext');
+          var act = i.getAttribute('data-action');
+          closeCmd();
+          if (href) window.location.href = href;
+          else if (ext) window.open(ext, '_blank', 'noopener,noreferrer');
+          else if (act === 'toggle-theme') toggleTheme();
+          else if (act === 'copy-email') {
+            if (navigator.clipboard) navigator.clipboard.writeText('partofcosmmos@gmail.com');
+            showToast('Email copied');
+          }
+        });
+      });
     })();
   </script>
   <script type="module" src="/cosmos-rambler/rambler-widget.js" data-ws="wss://cosmos-rambler.partofcosmmos.workers.dev/ws/rambler" data-fallback-url="https://dualplane-groq-dict.partofcosmmos.workers.dev" data-lang="en-IN"></script>

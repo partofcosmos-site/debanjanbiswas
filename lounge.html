@@ -7,7 +7,7 @@
   <meta name="description" content="Personal cinema and anime archive.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>
     (function(){
@@ -19,8 +19,11 @@
 <body>
 
   <header class="site-header">
-    <div class="nav-container wide">
-      <a href="index.html" class="brand-mark">Debanjan Biswas</a>
+    <div class="nav-container">
+      <a href="index.html" class="brand-mark">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Debanjan Biswas</span>
+      </a>
       <div class="nav-right">
         <nav class="desktop-menu" aria-label="Primary">
           <a href="lab.html" class="nav-link">Orbit Lab</a>
@@ -28,14 +31,16 @@
           <a href="resume.html" class="nav-link">CV</a>
           <a href="contact.html" class="nav-link">Contact</a>
         </nav>
-        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-        </button>
-        <button type="button" class="mobile-toggle" aria-label="Toggle Menu">
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
-            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"></path>
-          </svg>
-        </button>
+        <div class="nav-controls">
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </button>
+          <button type="button" class="mobile-toggle" aria-label="Toggle Menu">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+              <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
+          </button>
+        </div>
       </div>
     </div>
     <div class="mobile-menu">
@@ -48,45 +53,43 @@
       </nav>
     </div>
   </header>
-  <main class="page-shell wide">
-    <section class="intro" style="margin-bottom: 24px;">
+
+  <main class="page-shell">
+    <section class="intro">
       <h1>Lounge</h1>
       <p>Science-fiction cinema and anime archive.</p>
     </section>
-<div class="lounge-controls-container" style="grid-template-cols: 1fr; margin-bottom: 2rem;">
-        <!-- Search & Filter Tab Row -->
-        <div class="lounge-search-panel" style="padding: 1rem; border-radius: 1rem; display: flex; flex-direction: column; gap: 1rem; width: 100%;">
-          <div class="search-input-wrapper">
-            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
-            <input type="text" id="lounge-search" placeholder="Search title, genre, keyword..." class="lounge-search-field">
-          </div>
-          
-          <div class="lounge-tabs-row" style="display: flex; justify-content: space-between; align-items: center; width: 100%; flex-wrap: wrap; gap: 0.5rem;">
-            <div style="display: flex; gap: 0.5rem;">
-              <button class="lounge-tab active" data-category="all">All Content</button>
-              <button class="lounge-tab" data-category="anime">Anime Series</button>
-              <button class="lounge-tab" data-category="movie">Sci-Fi Cinema</button>
-              <button class="lounge-tab" data-category="music">Curated Music</button>
-            </div>
-            <button class="lounge-manage-btn" id="open-curator-btn" aria-label="Open Curator Console" style="display: none;">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06-.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
-              <span>Curator Console</span>
-            </button>
-          </div>
-        </div>
-      </div>
 
-      <div id="lounge-grid" class="lounge-grid">
-        <!-- Dynamic cards loaded via JavaScript API client -->
-        <div class="sync-loader-container" style="grid-column: 1 / -1; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 250px; gap: 1.25rem; width: 100%;">
-          <div class="galaxy-loader"></div>
-          <span style="font-family: var(--font-mono); font-size: 0.85rem; letter-spacing: 0.05em; color: var(--accent-indigo); text-align: center; max-width: 320px;">Aligning spacetime grids... Loading curated gallery via public API</span>
+    <div class="lounge-controls-container">
+      <div class="lounge-search-panel">
+        <div class="search-input-wrapper">
+          <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          <input type="text" id="lounge-search" placeholder="Search title, genre, keyword..." class="lounge-search-field">
+        </div>
+
+        <div class="lounge-tabs-row" style="display: flex; justify-content: space-between; align-items: center; width: 100%; flex-wrap: wrap; gap: 8px;">
+          <div style="display: flex; flex-wrap: wrap; gap: 6px;">
+            <button type="button" class="lounge-tab active" data-category="all">All Content</button>
+            <button type="button" class="lounge-tab" data-category="anime">Anime Series</button>
+            <button type="button" class="lounge-tab" data-category="movie">Sci-Fi Cinema</button>
+            <button type="button" class="lounge-tab" data-category="music">Curated Music</button>
+          </div>
+          <button type="button" class="lounge-manage-btn btn-ghost" id="open-curator-btn" aria-label="Open Curator Console" style="display: none;">
+            <span>Curator Console</span>
+          </button>
         </div>
       </div>
+    </div>
+
+    <div id="lounge-grid" class="lounge-grid">
+      <div class="sync-loader-container" style="grid-column: 1 / -1; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 220px; gap: 12px; width: 100%;">
+        <span style="font-family: var(--font-mono); font-size: 12px; color: var(--ink-3); text-align: center;">Loading curated gallery...</span>
+      </div>
+    </div>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner wide">
+    <div class="footer-inner">
       <span>&copy; <span id="year-placeholder">2026</span> Debanjan Biswas</span>
       <div class="footer-links">
         <a href="index.html">Home</a>

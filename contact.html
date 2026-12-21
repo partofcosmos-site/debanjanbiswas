@@ -7,7 +7,7 @@
   <meta name="description" content="Contact Debanjan Biswas.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>
     (function(){
@@ -20,7 +20,10 @@
 
   <header class="site-header">
     <div class="nav-container">
-      <a href="index.html" class="brand-mark">Debanjan Biswas</a>
+      <a href="index.html" class="brand-mark">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Debanjan Biswas</span>
+      </a>
       <div class="nav-right">
         <nav class="desktop-menu" aria-label="Primary">
           <a href="lab.html" class="nav-link">Orbit Lab</a>
@@ -28,14 +31,16 @@
           <a href="resume.html" class="nav-link">CV</a>
           <a href="contact.html" class="nav-link active">Contact</a>
         </nav>
-        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-        </button>
-        <button type="button" class="mobile-toggle" aria-label="Toggle Menu">
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
-            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"></path>
-          </svg>
-        </button>
+        <div class="nav-controls">
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </button>
+          <button type="button" class="mobile-toggle" aria-label="Toggle Menu">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+              <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
+          </button>
+        </div>
       </div>
     </div>
     <div class="mobile-menu">
@@ -49,8 +54,8 @@
     </div>
   </header>
 
-  <main class="page-shell">
-    <section class="intro" style="margin-bottom: 24px;">
+  <main class="page-shell narrow">
+    <section class="intro">
       <h1>Contact</h1>
       <p>
         Email me directly at <a href="mailto:partofcosmmos@gmail.com" class="inline-link">partofcosmmos@gmail.com</a> or send a note using the form below.

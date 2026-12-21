@@ -7,7 +7,7 @@
   <meta name="description" content="Curriculum Vitae of Debanjan Biswas.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>
     (function(){
@@ -20,7 +20,10 @@
 
   <header class="site-header no-print">
     <div class="nav-container">
-      <a href="index.html" class="brand-mark">Debanjan Biswas</a>
+      <a href="index.html" class="brand-mark">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Debanjan Biswas</span>
+      </a>
       <div class="nav-right">
         <nav class="desktop-menu" aria-label="Primary">
           <a href="lab.html" class="nav-link">Orbit Lab</a>
@@ -28,14 +31,16 @@
           <a href="resume.html" class="nav-link active">CV</a>
           <a href="contact.html" class="nav-link">Contact</a>
         </nav>
-        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-        </button>
-        <button type="button" class="mobile-toggle" aria-label="Toggle Menu">
-          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
-            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"></path>
-          </svg>
-        </button>
+        <div class="nav-controls">
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </button>
+          <button type="button" class="mobile-toggle" aria-label="Toggle Menu">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
+              <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"></path>
+            </svg>
+          </button>
+        </div>
       </div>
     </div>
     <div class="mobile-menu">
@@ -49,89 +54,91 @@
     </div>
   </header>
 
-  <main class="page-shell">
+  <main class="page-shell narrow">
     <div class="cv-toolbar no-print">
       <a href="index.html" class="btn-ghost">&larr; Back</a>
       <button type="button" onclick="window.print()" class="btn-solid">Print / PDF</button>
     </div>
 
-    <header class="cv-header">
-      <h1>Debanjan Biswas</h1>
-      <p class="cv-sub">High School Student &middot; Robotics, Physics &amp; Open Software</p>
-      <div class="cv-contacts">
-        <span>West Bengal, India</span>
-        <a href="mailto:partofcosmmos@gmail.com">partofcosmmos@gmail.com</a>
-        <a href="https://debanjanbiswas.pages.dev" target="_blank" rel="noreferrer">debanjanbiswas.pages.dev</a>
-        <a href="https://github.com/partofcosmos-site" target="_blank" rel="noreferrer">github.com/partofcosmos-site</a>
-        <a href="https://www.linkedin.com/in/debanjan00/" target="_blank" rel="noreferrer">linkedin.com/in/debanjan00</a>
-      </div>
-    </header>
-
-    <section class="cv-section">
-      <h2>Projects &amp; Programs</h2>
-
-      <div class="cv-entry">
-        <div class="cv-entry-head">
-          <strong>IIT Kharagpur KRITI RISE / i-KITES</strong>
-          <span>May to June 2026</span>
+    <article class="cv-sheet">
+      <header class="cv-header">
+        <h1>Debanjan Biswas</h1>
+        <p class="cv-sub">High School Student &middot; Robotics, Physics &amp; Open Software</p>
+        <div class="cv-contacts">
+          <span>West Bengal, India</span>
+          <a href="mailto:partofcosmmos@gmail.com">partofcosmmos@gmail.com</a>
+          <a href="https://debanjanbiswas.pages.dev" target="_blank" rel="noreferrer">debanjanbiswas.pages.dev</a>
+          <a href="https://github.com/partofcosmos-site" target="_blank" rel="noreferrer">github.com/partofcosmos-site</a>
+          <a href="https://www.linkedin.com/in/debanjan00/" target="_blank" rel="noreferrer">linkedin.com/in/debanjan00</a>
         </div>
-        <div class="cv-role">Residential Summer Program Participant</div>
-        <ul>
-          <li>Completed six-week residential training in mechatronics, Arduino circuit design, and sensor interfacing.</li>
-          <li>Built the PK13 autonomous IR line-following and ultrasonic obstacle-avoidance robot with a five-member team and presented at the PRAVAH Science Fair.</li>
-        </ul>
-      </div>
+      </header>
 
-      <div class="cv-entry">
-        <div class="cv-entry-head">
-          <strong>SHADOWLINE 4.0 (In Development)</strong>
-          <span>2026 to Present</span>
+      <section class="cv-section">
+        <h2>Projects &amp; Programs</h2>
+
+        <div class="cv-entry">
+          <div class="cv-entry-head">
+            <strong>IIT Kharagpur KRITI RISE / i-KITES</strong>
+            <span>May to June 2026</span>
+          </div>
+          <div class="cv-role">Residential Summer Program Participant</div>
+          <ul>
+            <li>Completed six-week residential training in mechatronics, Arduino circuit design, and sensor interfacing.</li>
+            <li>Built the PK13 autonomous IR line-following and ultrasonic obstacle-avoidance robot with a five-member team and presented at the PRAVAH Science Fair.</li>
+          </ul>
         </div>
-        <div class="cv-role">Project Lead, NASA Space Apps Challenge 2026</div>
-        <ul>
-          <li>Ongoing Lunar South-Pole illumination study examining grazing solar elevation and terrain shadowing tradeoffs near the Shackleton-de Gerlache Connecting Ridge.</li>
-        </ul>
-      </div>
 
-      <div class="cv-entry">
-        <div class="cv-entry-head">
-          <strong>Hybrid BCI Prosthetic Arm Concept</strong>
-          <span>Oct to Nov 2026</span>
+        <div class="cv-entry">
+          <div class="cv-entry-head">
+            <strong>SHADOWLINE 4.0 (In Development)</strong>
+            <span>2026 to Present</span>
+          </div>
+          <div class="cv-role">Project Lead, NASA Space Apps Challenge 2026</div>
+          <ul>
+            <li>Ongoing Lunar South-Pole illumination study examining grazing solar elevation and terrain shadowing tradeoffs near the Shackleton-de Gerlache Connecting Ridge.</li>
+          </ul>
         </div>
-        <div class="cv-role">Student Designer, NYAS Junior Academy</div>
-        <ul>
-          <li>Early-stage concept study exploring low-cost hybrid EEG-EMG sensing ideas, tendon-driven mechanics, and introductory 3D CAD geometry.</li>
-        </ul>
-      </div>
 
-      <div class="cv-entry">
-        <div class="cv-entry-head">
-          <strong>Part of Cosmos, Savantix &amp; Publishing</strong>
-          <span>2025 to Present</span>
+        <div class="cv-entry">
+          <div class="cv-entry-head">
+            <strong>Hybrid BCI Prosthetic Arm Concept</strong>
+            <span>Oct to Nov 2026</span>
+          </div>
+          <div class="cv-role">Student Designer, NYAS Junior Academy</div>
+          <ul>
+            <li>Early-stage concept study exploring low-cost hybrid EEG-EMG sensing ideas, tendon-driven mechanics, and introductory 3D CAD geometry.</li>
+          </ul>
         </div>
-        <div class="cv-role">Creator &amp; Author</div>
+
+        <div class="cv-entry">
+          <div class="cv-entry-head">
+            <strong>Part of Cosmos, Savantix &amp; Publishing</strong>
+            <span>2025 to Present</span>
+          </div>
+          <div class="cv-role">Creator &amp; Author</div>
+          <ul>
+            <li>Built free student web tools on Cloudflare Pages (savantix.pages.dev, partofcosmos.pages.dev) and an interactive Newtonian orbital sandbox.</li>
+            <li>Self-typeset and published <em>The Olympiad Biologist</em> on Amazon KDP and publish physics walkthroughs on YouTube (@part_of_cosmos).</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="cv-section">
+        <h2>Recognition &amp; Communities</h2>
         <ul>
-          <li>Built free student web tools on Cloudflare Pages (savantix.pages.dev, partofcosmos.pages.dev) and an interactive Newtonian orbital sandbox.</li>
-          <li>Self-typeset and published <em>The Olympiad Biologist</em> on Amazon KDP and publish physics walkthroughs on YouTube (@part_of_cosmos).</li>
+          <li><strong>GAAC 2026:</strong> Honors medalist and International Team Rank #48 (Global Astronomy &amp; Astrophysics Competition).</li>
+          <li><strong>Citizen Astronomy:</strong> Asteroid plate-solving with Astrometrica on Pan-STARRS image sets.</li>
+          <li><strong>NMMS Scholar (2023):</strong> National Means-cum-Merit Scholarship recipient, Government of India.</li>
+          <li><strong>Communities:</strong> NSRI, Synthica, and Hack Club.</li>
         </ul>
-      </div>
-    </section>
+      </section>
 
-    <section class="cv-section">
-      <h2>Recognition &amp; Communities</h2>
-      <ul>
-        <li><strong>GAAC 2026:</strong> Honors medalist and International Team Rank #48 (Global Astronomy &amp; Astrophysics Competition).</li>
-        <li><strong>Citizen Astronomy:</strong> Asteroid plate-solving with Astrometrica on Pan-STARRS image sets.</li>
-        <li><strong>NMMS Scholar (2023):</strong> National Means-cum-Merit Scholarship recipient, Government of India.</li>
-        <li><strong>Communities:</strong> NSRI, Synthica, and Hack Club.</li>
-      </ul>
-    </section>
-
-    <section class="cv-section">
-      <h2>Tools &amp; Hardware</h2>
-      <p><strong>Hardware:</strong> Arduino, IR and ultrasonic sensors, motor drivers, basic PCB layout, introductory 3D CAD.</p>
-      <p style="margin-top: 6px;"><strong>Software:</strong> Python, HTML5, CSS3, JavaScript, Cloudflare Pages, LaTeX, Astrometrica, Git, Linux, foundational C/C++.</p>
-    </section>
+      <section class="cv-section">
+        <h2>Tools &amp; Hardware</h2>
+        <p><strong>Hardware:</strong> Arduino, IR and ultrasonic sensors, motor drivers, basic PCB layout, introductory 3D CAD.</p>
+        <p style="margin-top: 6px;"><strong>Software:</strong> Python, HTML5, CSS3, JavaScript, Cloudflare Pages, LaTeX, Astrometrica, Git, Linux, foundational C/C++.</p>
+      </section>
+    </article>
   </main>
 
   <footer class="site-footer no-print">
