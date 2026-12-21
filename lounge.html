@@ -1,84 +1,67 @@
 <!DOCTYPE html>
-<html lang="en" data-scroll-behavior="smooth">
+<html lang="en" data-theme="paper">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Cosmic Lounge | Debanjan Biswas</title>
-  <meta name="description" content="A curated recess of anime watch history, sci-fi movies, and cosmic thoughts by Debanjan Biswas.">
+  <title>Lounge | Debanjan Biswas</title>
+  <meta name="description" content="Personal science-fiction cinema and anime archive by Debanjan Biswas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>
+    (function(){
+      var t = localStorage.getItem('db_theme');
+      if (t === 'graphite' || t === 'paper') document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
 </head>
-<body>
+<body class="editorial-page">
 
-  <!-- Cosmic Background Layers -->
-  <div class="cosmic-background">
-    <canvas class="cosmic-canvas"></canvas>
-    <div class="planet-sphere">
-      <div class="planet-clouds"></div>
-    </div>
-    <div class="glow-blob glow-left"></div>
-    <div class="glow-blob glow-right"></div>
-  </div>
-  <div class="cosmic-grid"></div>
-
-  <!-- Header / Navigation Bar -->
-  <header>
+  <header class="site-header">
     <div class="nav-container">
-      <a href="index.html" class="logo">
-        <div class="logo-icon">DB</div>
-        <span class="logo-text">Debanjan</span>
+      <a href="index.html" class="brand-mark">
+        <span class="brand-monogram">DB</span>
+        <span class="brand-name">Debanjan Biswas</span>
       </a>
-      <!-- Desktop Navigation -->
-      <nav class="desktop-menu">
-        <a href="index.html" class="nav-link">Home</a>
-        <a href="resources.html" class="nav-link">Resources</a>
-        <a href="lab.html" class="nav-link">Lab</a>
-        <a href="lounge.html" class="nav-link active">Lounge</a>
+      <nav class="desktop-menu" aria-label="Primary">
+        <a href="index.html" class="nav-link">Index</a>
+        <a href="lab.html" class="nav-link">Orbit Lab</a>
+        <a href="resources.html" class="nav-link">Reading</a>
+        <a href="resume.html" class="nav-link">CV</a>
         <a href="contact.html" class="nav-link">Contact</a>
       </nav>
-      <!-- Mobile toggle menu button -->
-      <button class="mobile-toggle" aria-label="Toggle Menu">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-        </svg>
-      </button>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme">
+          <span class="theme-dot"></span>
+          <span id="theme-label">Paper</span>
+        </button>
+        <button type="button" class="mobile-toggle" aria-label="Toggle Menu">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
     </div>
-    <!-- Mobile dropdown menu -->
     <div class="mobile-menu">
       <nav>
-        <a href="index.html" class="mobile-nav-link">Home</a>
-        <a href="resources.html" class="mobile-nav-link">Resources</a>
-        <a href="lab.html" class="mobile-nav-link">Lab</a>
-        <a href="lounge.html" class="mobile-nav-link active">Lounge</a>
+        <a href="index.html" class="mobile-nav-link">Index</a>
+        <a href="lab.html" class="mobile-nav-link">Orbit Lab</a>
+        <a href="resources.html" class="mobile-nav-link">Reading</a>
+        <a href="resume.html" class="mobile-nav-link">CV</a>
         <a href="contact.html" class="mobile-nav-link">Contact</a>
       </nav>
     </div>
   </header>
-
-  <!-- Main Content container -->
-  <main class="container">
-    <section class="page-section">
-      <div class="page-ambient-lights">
-        <div class="ambient-light-1"></div>
-        <div class="ambient-light-2"></div>
-      </div>
-
-      <!-- Page Header -->
-      <div style="margin-bottom: 2rem; position: relative; z-index: 10;">
-        <span class="text-sm-mono" style="color: var(--accent-indigo); text-transform: uppercase; letter-spacing: 0.1em; display: flex; align-items: center; gap: 0.375rem;">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
-          Cosmic Recess &amp; Lounge
-        </span>
-        <h1 class="hero-title" style="margin-top: 0.5rem; margin-bottom: 1rem;">The Cosmic Lounge</h1>
-        <p class="hero-tagline" style="margin-bottom: 1.5rem; max-width: 44rem;">
-          A premium, interactive gallery of my personal watch history and favorite science-fiction cinema. Click or hover any poster card to flip it and view official details, synopses, and ratings.
-        </p>
-        <div class="w-12 h-0.5 bg-gradient-to-r from-indigo-500 to-pink-500 rounded-full" style="width: 3rem; height: 2px; background: linear-gradient(to right, #6366f1, #ec4899); border-radius: 999px; margin-bottom: 1rem;"></div>
-      </div>
-
-      <!-- Controls Panel -->
-      <div class="lounge-controls-container" style="grid-template-cols: 1fr; margin-bottom: 2rem;">
+  <main class="editorial-shell">
+    <section class="page-intro">
+      <span class="mono-tag">PERSONAL ARCHIVE</span>
+      <h1>Lounge</h1>
+      <p>A personal catalog of science-fiction films and anime I keep on the side, outside of physics and hardware work.</p>
+    </section>
+<div class="lounge-controls-container" style="grid-template-cols: 1fr; margin-bottom: 2rem;">
         <!-- Search & Filter Tab Row -->
-        <div class="glass-panel lounge-search-panel" style="padding: 1rem; border-radius: 1rem; display: flex; flex-direction: column; gap: 1rem; width: 100%;">
+        <div class="lounge-search-panel" style="padding: 1rem; border-radius: 1rem; display: flex; flex-direction: column; gap: 1rem; width: 100%;">
           <div class="search-input-wrapper">
             <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
             <input type="text" id="lounge-search" placeholder="Search title, genre, keyword..." class="lounge-search-field">
@@ -106,93 +89,41 @@
           <span style="font-family: var(--font-mono); font-size: 0.85rem; letter-spacing: 0.05em; color: var(--accent-indigo); text-align: center; max-width: 320px;">Aligning spacetime grids... Loading curated gallery via public API</span>
         </div>
       </div>
-    </section>
+    
   </main>
 
-  <!-- Footer Layout -->
-  <footer>
-    <div class="footer-content">
-      <p class="copyright">Â© <span id="year-placeholder">2026</span> Debanjan Biswas. All rights reserved.</p>
-      <p class="title-meta">Full Stack Developer &amp; Physics Aspirant</p>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; <span id="year-placeholder">2026</span> Debanjan Biswas</span>
+      <div class="footer-links">
+        <span>PHYSICS &middot; ROBOTICS &middot; OPEN SOFTWARE</span>
+        <a href="lounge.html">Lounge</a>
+        <a href="resume.html">CV</a>
+      </div>
     </div>
   </footer>
-
-  <!-- Curator Console Modal Overlay -->
-  <div id="curator-modal" class="curator-modal-overlay">
-    <div class="curator-modal-content">
-      <div class="curator-modal-header">
-        <h3>Curator Console</h3>
-        <button class="curator-close-btn" id="close-curator-btn" aria-label="Close Modal">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
-        </button>
-      </div>
-      
-      <div id="curator-status-msg" class="curator-status"></div>
-
-      <!-- Add Item Form -->
-      <div class="curator-field-group">
-        <label>Retrieve Item (MAL ID / TMDB URL / Anisuge URL / Search query)</label>
-        <div style="display: flex; gap: 0.5rem;">
-          <input type="text" id="curator-lookup" class="curator-input" placeholder="e.g. 9253 or anisuge.tv/watch/... or Death Note" style="flex: 1;">
-          <select id="curator-type" class="curator-select" style="width: 100px;">
-            <option value="anime">Anime</option>
-            <option value="movie">Movie</option>
-            <option value="music">Music</option>
-          </select>
-          <button id="curator-fetch-btn" class="curator-btn curator-btn-primary">Add Item</button>
-        </div>
-        <span style="font-size: 0.65rem; color: #64748b; font-family: var(--font-mono); margin-top: 0.1rem;">Pasting an Anisuge watch link will automatically extract and resolve its name.</span>
-      </div>
-
-      <div class="curator-form-row">
-        <div class="curator-field-group">
-          <label>Custom Rating Override</label>
-          <input type="text" id="curator-rating" class="curator-input" placeholder="e.g. 9.8 / 10">
-        </div>
-        <div class="curator-field-group">
-          <label>Custom Genres / Tags</label>
-          <input type="text" id="curator-tags" class="curator-input" placeholder="e.g. Sci-Fi, Psychological">
-        </div>
-      </div>
-
-      <!-- Active List Editor -->
-      <div class="curator-list-section">
-        <h4>Currently Displayed Items</h4>
-        <div class="curator-items-table-wrapper">
-          <table class="curator-items-table">
-            <thead>
-              <tr>
-                <th>Title</th>
-                <th>Type</th>
-                <th>ID</th>
-                <th style="width: 40px; text-align: center;">Del</th>
-              </tr>
-            </thead>
-            <tbody id="curator-items-list">
-              <!-- JS builds current rows here -->
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <!-- Modal Bottom Bar Actions -->
-      <div class="curator-bottom-bar" style="margin-top: 1.5rem;">
-        <button id="curator-reset-btn" class="curator-btn curator-btn-secondary" style="border-color: rgba(239, 68, 68, 0.2); color: #f87171;">Reset to Default</button>
-        <div style="display: flex; gap: 0.5rem;">
-          <button id="curator-export-btn" class="curator-btn curator-btn-secondary">Copy Config Array</button>
-          <button id="curator-save-btn" class="curator-btn curator-btn-secondary">Save Locally</button>
-          <button id="curator-sync-btn" class="curator-btn curator-btn-primary" style="background: linear-gradient(135deg, #10b981, #059669); border: none; box-shadow: 0 0 12px rgba(16, 185, 129, 0.25);">Publish to Live Site</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-
-
 
   <script src="app.js"></script>
   <script>
     document.getElementById("year-placeholder").textContent = new Date().getFullYear();
+    (function() {
+      var root = document.documentElement;
+      var btn = document.getElementById('theme-toggle');
+      var lbl = document.getElementById('theme-label');
+      function syncLabel() {
+        var cur = root.getAttribute('data-theme') || 'paper';
+        if (lbl) lbl.textContent = cur === 'paper' ? 'Paper' : 'Graphite';
+      }
+      syncLabel();
+      if (btn) {
+        btn.addEventListener('click', function() {
+          var next = (root.getAttribute('data-theme') || 'paper') === 'paper' ? 'graphite' : 'paper';
+          root.setAttribute('data-theme', next);
+          localStorage.setItem('db_theme', next);
+          syncLabel();
+        });
+      }
+    })();
   </script>
   <script type="module" src="/cosmos-rambler/rambler-widget.js" data-ws="wss://cosmos-rambler.partofcosmmos.workers.dev/ws/rambler" data-fallback-url="https://dualplane-groq-dict.partofcosmmos.workers.dev" data-lang="en-IN"></script>
 </body>

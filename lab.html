@@ -1,279 +1,221 @@
 <!DOCTYPE html>
-<html lang="en" data-scroll-behavior="smooth">
+<html lang="en" data-theme="paper">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Physics Sandbox Lab | Debanjan Biswas</title>
-  <meta name="description" content="Interactive Newtonian mechanics sandbox simulator by Debanjan Biswas, INPhO candidate &amp; JEE Advanced aspirant.">
+  <title>Orbit Lab | Debanjan Biswas</title>
+  <meta name="description" content="Interactive Newtonian mechanics and Velocity Verlet orbital dynamics sandbox by Debanjan Biswas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <!-- KaTeX for beautiful math rendering -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
   <script>
+    (function(){
+      var t = localStorage.getItem('db_theme');
+      if (t === 'graphite' || t === 'paper') document.documentElement.setAttribute('data-theme', t);
+    })();
     document.addEventListener("DOMContentLoaded", function() {
-      renderMathInElement(document.body, {
-        delimiters: [
-          {left: '$$', right: '$$', display: true},
-          {left: '$', right: '$', display: false}
-        ],
-        throwOnError: false
-      });
+      if (typeof renderMathInElement === "function") {
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: '$$', right: '$$', display: true},
+            {left: '$', right: '$', display: false}
+          ],
+          throwOnError: false
+        });
+      }
     });
   </script>
 </head>
-<body>
+<body class="editorial-page">
 
-  <!-- Cosmic Background Layers -->
-  <div class="cosmic-background">
-    <canvas class="cosmic-canvas"></canvas>
-    <div class="planet-sphere">
-      <div class="planet-clouds"></div>
-    </div>
-    <div class="glow-blob glow-left"></div>
-    <div class="glow-blob glow-right"></div>
-  </div>
-  <div class="cosmic-grid"></div>
-
-  <!-- Header / Navigation Bar -->
-  <header>
+  <header class="site-header">
     <div class="nav-container">
-      <a href="index.html" class="logo">
-        <div class="logo-icon">DB</div>
-        <span class="logo-text">Debanjan</span>
+      <a href="index.html" class="brand-mark">
+        <span class="brand-monogram">DB</span>
+        <span class="brand-name">Debanjan Biswas</span>
       </a>
-      <!-- Desktop Navigation -->
-      <nav class="desktop-menu">
-        <a href="index.html" class="nav-link">Home</a>
-        <a href="resources.html" class="nav-link">Resources</a>
-        <a href="lab.html" class="nav-link active">Lab</a>
-        <a href="lounge.html" class="nav-link">Lounge</a>
+      <nav class="desktop-menu" aria-label="Primary">
+        <a href="index.html" class="nav-link">Index</a>
+        <a href="lab.html" class="nav-link active">Orbit Lab</a>
+        <a href="resources.html" class="nav-link">Reading</a>
+        <a href="resume.html" class="nav-link">CV</a>
         <a href="contact.html" class="nav-link">Contact</a>
       </nav>
-      <!-- Mobile toggle menu button -->
-      <button class="mobile-toggle" aria-label="Toggle Menu">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-        </svg>
-      </button>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme">
+          <span class="theme-dot"></span>
+          <span id="theme-label">Paper</span>
+        </button>
+        <button type="button" class="mobile-toggle" aria-label="Toggle Menu">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
     </div>
-    <!-- Mobile dropdown menu -->
     <div class="mobile-menu">
       <nav>
-        <a href="index.html" class="mobile-nav-link">Home</a>
-        <a href="resources.html" class="mobile-nav-link">Resources</a>
-        <a href="lab.html" class="mobile-nav-link active">Lab</a>
-        <a href="lounge.html" class="mobile-nav-link">Lounge</a>
+        <a href="index.html" class="mobile-nav-link">Index</a>
+        <a href="lab.html" class="mobile-nav-link active">Orbit Lab</a>
+        <a href="resources.html" class="mobile-nav-link">Reading</a>
+        <a href="resume.html" class="mobile-nav-link">CV</a>
         <a href="contact.html" class="mobile-nav-link">Contact</a>
       </nav>
     </div>
   </header>
 
-  <!-- Main Content container -->
-  <main class="container" style="align-items: center;">
-    <section class="page-section" style="width: 100%; align-items: center;">
-      <div class="page-ambient-lights">
-        <div class="ambient-light-1"></div>
-        <div class="ambient-light-2"></div>
-      </div>
+  <main class="editorial-shell">
+    <section class="page-intro">
+      <span class="mono-tag">INTERACTIVE NUMERICAL SANDBOX / VELOCITY VERLET</span>
+      <h1>Orbit Lab</h1>
+      <p>Symplectic Newtonian mechanics sandbox for exploring circular, elliptical, binary, and N-body satellite trajectories with live specific orbital energy and eccentricity telemetry.</p>
+    </section>
 
-      <!-- Page Header -->
-      <div style="margin-bottom: 3.5rem; text-align: center; max-width: 36rem; position: relative; z-index: 10;">
-        <span class="text-sm-mono" style="color: var(--accent-indigo); text-transform: uppercase; letter-spacing: 0.1em; display: inline-flex; align-items: center; justify-content: center; gap: 0.375rem;">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
-          Physics Sandbox Node
+    <section class="sandbox-wrapper">
+      <div class="sandbox-header">
+        <span class="sandbox-title-badge">
+          <span class="status-dot"></span>
+          <span>60 FPS SYMPLECTIC INTEGRATOR</span>
         </span>
-        <h1 class="hero-title" style="margin-top: 0.5rem; margin-bottom: 0.75rem; font-size: 2.5rem;">The Cosmos Lab</h1>
-        <p class="hero-tagline" style="margin-bottom: 1.5rem; color: #94a3b8; font-size: 0.875rem; line-height: 1.6;">
-          Interactive Newtonian mechanics sandbox simulator to visualize satellite orbital dynamics.
-        </p>
-        <div class="w-12 h-0.5 bg-gradient-to-r from-indigo-500 to-pink-500 rounded-full" style="width: 3rem; height: 2px; background: linear-gradient(to right, #6366f1, #ec4899); border-radius: 999px; margin: 0 auto;"></div>
+        <button type="button" class="sandbox-clear-btn">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+          Clear Sandbox
+        </button>
       </div>
 
-      <!-- Sandbox Interactive Component wrapper -->
-      <div class="sandbox-wrapper">
-        <div class="sandbox-header">
-          <span class="sandbox-title-badge">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="4"></circle><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line></svg>
-            Orbit Mechanics
-          </span>
-          <button class="sandbox-clear-btn">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"></path></svg>
-            Clear Sandbox
-          </button>
+      <div class="sandbox-canvas-container">
+        <canvas class="sandbox-canvas-el"></canvas>
+        <div class="sandbox-canvas-overlay">
+          Click to spawn circular orbit, or drag to launch with custom velocity vector
         </div>
-
-        <div class="glass-panel sandbox-canvas-container" style="position: relative;">
-          <canvas class="sandbox-canvas-el"></canvas>
-          <div class="sandbox-canvas-overlay">
-            <span>Click and drag to launch a satellite planet with custom velocity</span>
-          </div>
-          <div class="sandbox-hud" style="position: absolute; top: 1rem; left: 1rem; pointer-events: none; font-family: var(--font-mono); font-size: 9px; color: #94a3b8; background: rgba(1, 3, 7, 0.85); padding: 0.5rem 0.75rem; border-radius: 0.5rem; border: 1px solid rgba(255,255,255,0.04); display: flex; flex-direction: column; gap: 0.25rem; z-index: 20; text-align: left;">
-            <div>Satellites: <span id="hud-count" style="color: #fff; font-weight: 600;">0</span></div>
-            <div>Energy (Specific): <span id="hud-energy" style="color: #818cf8; font-weight: 600;">-</span></div>
-            <div>Orbit Type: <span id="hud-orbit" style="color: #4ade80; font-weight: 600;">-</span></div>
-            <div>Eccentricity: <span id="hud-ecc" style="color: #ec4899; font-weight: 600;">-</span></div>
-          </div>
+        <div class="sandbox-hud">
+          <div>Satellites: <span id="hud-count">0</span></div>
+          <div>Specific Energy: <span id="hud-energy">-</span></div>
+          <div>Orbit Type: <span id="hud-orbit">-</span></div>
+          <div>Eccentricity: <span id="hud-ecc">-</span></div>
         </div>
+      </div>
 
-        <div class="glass-panel sandbox-controls">
+      <div class="sandbox-controls">
+        <div>
           <div class="sandbox-slider-info">
-            <span>Central Star Mass ($M$):</span>
+            <span>Central Star Mass ($M$)</span>
             <span class="mass-val">5000 kg</span>
           </div>
-          <input 
-            type="range"
-            min="5000"
-            max="30000"
-            step="1000"
-            value="5000"
-            class="sandbox-slider-input"
-          >
-          <div class="sandbox-slider-labels" style="margin-bottom: 1.5rem;">
+          <input type="range" min="5000" max="30000" step="1000" value="5000" class="sandbox-slider-input" aria-label="Central star mass">
+          <div class="sandbox-slider-labels">
             <span>Weak gravity</span>
             <span>Strong gravity</span>
           </div>
+        </div>
 
-          <div class="sandbox-slider-info">
-            <span>Simulation Orbit Presets:</span>
+        <div>
+          <div class="sandbox-slider-info" style="margin-bottom: 8px;">
+            <span>Orbital Presets</span>
           </div>
-          <div class="presets-panel" style="margin-bottom: 1rem;">
-            <button class="preset-btn" data-preset="circular">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="4"></circle></svg>
-              Circular Orbit
-            </button>
-            <button class="preset-btn" data-preset="binary">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="12" rx="10" ry="4"></ellipse><ellipse cx="12" cy="12" rx="4" ry="10"></ellipse></svg>
-              Binary System
-            </button>
-            <button class="preset-btn" data-preset="elliptical">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
-              Elliptical Keplerian
-            </button>
-            <button class="preset-btn" data-preset="moon">
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"></circle><circle cx="18" cy="8" r="2"></circle></svg>
-              Planet &amp; Moon
-            </button>
+          <div class="presets-panel">
+            <button type="button" class="preset-btn" data-preset="circular">Circular Orbit</button>
+            <button type="button" class="preset-btn" data-preset="binary">Binary System</button>
+            <button type="button" class="preset-btn" data-preset="elliptical">Elliptical Keplerian</button>
+            <button type="button" class="preset-btn" data-preset="moon">Planet &amp; Moon</button>
           </div>
+        </div>
 
-          <div class="sandbox-slider-info" style="margin-top: 0.5rem; margin-bottom: 0.5rem;">
-            <span>Physics Mode Options:</span>
+        <div>
+          <div class="sandbox-slider-info" style="margin-bottom: 8px;">
+            <span>Physics Options</span>
           </div>
-          <div class="options-panel" style="display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 0.5rem;">
-            <label class="checkbox-container" style="display: flex; align-items: center; gap: 0.5rem; color: #94a3b8; font-size: 0.8rem; cursor: pointer; font-family: var(--font-mono);">
-              <input type="checkbox" id="nbody-toggle" style="accent-color: var(--accent-indigo);">
+          <div class="options-panel">
+            <label class="checkbox-container">
+              <input type="checkbox" id="nbody-toggle">
               N-Body Gravity (Mutual)
             </label>
-            <label class="checkbox-container" style="display: flex; align-items: center; gap: 0.5rem; color: #94a3b8; font-size: 0.8rem; cursor: pointer; font-family: var(--font-mono);">
-              <input type="checkbox" id="collision-toggle" checked style="accent-color: var(--accent-indigo);">
+            <label class="checkbox-container">
+              <input type="checkbox" id="collision-toggle" checked>
               Planet Collisions
             </label>
-            <label class="checkbox-container" style="display: flex; align-items: center; gap: 0.5rem; color: #94a3b8; font-size: 0.8rem; cursor: pointer; font-family: var(--font-mono);">
-              <input type="checkbox" id="kepler-toggle" style="accent-color: var(--accent-indigo);">
+            <label class="checkbox-container">
+              <input type="checkbox" id="kepler-toggle">
               Kepler's 2nd Law (Equal Areas)
             </label>
           </div>
-
-          <div style="border-top: 1px solid rgba(255, 255, 255, 0.05); padding-top: 1rem; margin-top: 0.5rem; display: flex; flex-direction: column; gap: 0.5rem;">
-            <span style="font-weight: 600; color: #fff; font-size: 0.85rem; font-family: var(--font-sans);">Quick Instruction Manual:</span>
-            <ul style="padding-left: 1rem; color: #94a3b8; display: flex; flex-direction: column; gap: 0.35rem; list-style-type: disc; font-size: 0.75rem; font-family: var(--font-sans); line-height: 1.4;">
-              <li><strong>Drag &amp; Launch:</strong> Click and drag anywhere in the canvas to draw a velocity vector. A dashed path prediction line will show you where the planet will go! Release to launch.</li>
-              <li><strong>Quick Circular Launch:</strong> Simple click anywhere in the canvas to instantly spawn a planet in a stable circular orbit at that distance.</li>
-              <li><strong>Select Presets:</strong> Click preset buttons to quickly load classic setups (e.g. <em>Planet &amp; Moon</em> system).</li>
-              <li><strong>Interactive HUD:</strong> Hover your mouse cursor over any active planet to inspect its real-time Specific Orbital Energy, Eccentricity, and Orbit Type.</li>
-              <li><strong>Mutual Gravity (N-Body):</strong> Toggle this to enable gravity between planets, causing multi-body chaos, collisions, or nested orbits (moon systems).</li>
-              <li><strong>Kepler's 2nd Law:</strong> Enable this to render visual "swept area" wedges for the active planet to verify equal areas are swept in equal time intervals.</li>
-            </ul>
-          </div>
         </div>
       </div>
+    </section>
 
-      <!-- How it Works section -->
-      <div class="sandbox-explain-section">
-        <h2 class="section-subtitle-line" style="margin-bottom: 2rem;">
-          <span class="span-indigo"></span>
-          How it Works: Physics &amp; Mechanics
-        </h2>
-        
-        <p class="hero-tagline" style="color: #cbd5e1; font-size: 0.9rem; line-height: 1.6; max-width: 100%; margin-bottom: 1.5rem;">
-          This sandbox simulates planetary orbits around a heavy central star using Newtonian mechanics. It runs on a continuous numerical integration loop, calculating gravitational forces and updating position vectors at 60 frames per second.
-        </p>
+    <section class="ledger-section last-section">
+      <div class="section-rail">
+        <span class="section-index">01</span>
+        <h2 class="section-heading">Model &amp; Equations</h2>
+        <p class="section-note">Symplectic Velocity Verlet updates preserve mechanical energy far better than explicit Euler over long orbital periods.</p>
+      </div>
 
-        <div class="physics-derivations-grid">
-          
-          <div class="glass-panel" style="padding: 1.5rem; border-radius: 0.75rem; background: rgba(255,255,255,0.01); border: 1px solid rgba(255,255,255,0.03);">
-            <h3 style="font-size: 0.95rem; font-weight: 700; color: #fff; margin-bottom: 0.75rem;">1. Newton's Law of Universal Gravitation</h3>
-            <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.5; margin-bottom: 0.75rem;">
-              The gravitational force $\vec{F}$ acting on a satellite of mass $m$ due to a central body of mass $M$ at distance $r$ is:
-            </p>
-            <div class="math-block" style="font-family: inherit; background: none; border: none; padding: 0; margin: 0.5rem 0;">
-              $$\vec{F} = G \frac{M \cdot m}{r^2} \hat{r}$$
-            </div>
-            <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.5; margin-top: 1rem; margin-bottom: 0.75rem;">
-              Applying Newton's second law ($F = m \cdot a$), the mass of the satellite cancels out, meaning its acceleration depends solely on the star's mass and distance:
-            </p>
-            <div class="math-block" style="font-family: inherit; background: none; border: none; padding: 0; margin: 0.5rem 0;">
-              $$a = G \frac{M}{r^2}$$
-            </div>
+      <div>
+        <div class="physics-derivations-grid" style="margin-top: 0;">
+          <div class="derivation-card">
+            <h3>1. Universal Gravitation</h3>
+            <p>The gravitational force $\vec{F}$ on a satellite of mass $m$ due to a central mass $M$ at distance $r$ is:</p>
+            <div class="math-block">$$\vec{F} = -G \frac{M m}{r^2} \hat{r}, \qquad \vec{a} = -G \frac{M}{r^2} \hat{r}$$</div>
           </div>
 
-          <div class="glass-panel" style="padding: 1.5rem; border-radius: 0.75rem; background: rgba(255,255,255,0.01); border: 1px solid rgba(255,255,255,0.03);">
-            <h3 style="font-size: 0.95rem; font-weight: 700; color: #fff; margin-bottom: 0.75rem;">2. Stable Circular Orbit Preset</h3>
-            <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.5; margin-bottom: 0.75rem;">
-              For a perfect circular orbit, the centripetal acceleration ($a_c = v^2 / r$) must equal the gravitational acceleration:
-            </p>
-            <div class="math-block" style="font-family: inherit; background: none; border: none; padding: 0; margin: 0.5rem 0;">
-              $$\frac{v^2}{r} = G \frac{M}{r^2} \implies v = \sqrt{\frac{GM}{r}}$$
-            </div>
-            <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.5; margin-top: 1rem;">
-              When launching a planet, the engine calculates the tangential vector perpendicular to the radial vector and applies this exact velocity magnitude $v$ to establish a stable orbit.
-            </p>
+          <div class="derivation-card">
+            <h3>2. Circular Orbit Velocity</h3>
+            <p>Balancing centripetal acceleration $v^2 / r$ with gravitational acceleration yields the exact tangential launch speed:</p>
+            <div class="math-block">$$\frac{v^2}{r} = \frac{GM}{r^2} \implies v = \sqrt{\frac{GM}{r}}$$</div>
           </div>
 
-          <div class="glass-panel" style="padding: 1.5rem; border-radius: 0.75rem; background: rgba(255,255,255,0.01); border: 1px solid rgba(255,255,255,0.03);">
-            <h3 style="font-size: 0.95rem; font-weight: 700; color: #fff; margin-bottom: 0.75rem;">3. Velocity Verlet Integration</h3>
-            <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.5; margin-bottom: 1rem;">
-              The engine utilizes the symplectic Velocity Verlet integrator. Unlike standard Euler, it calculates position first, evaluates new acceleration, and then updates velocity to conserve mechanical energy over long time steps:
-            </p>
-            <div class="math-block" style="font-size: 0.75rem; line-height: 1.4;">
-              // 1. Position step<br>
-              x_new = x + v * dt + 0.5 * a * dtÂ²<br><br>
-              // 2. Acceleration step (gravitational field)<br>
-              a_new = G * M_sun / r_newÂ²<br><br>
-              // 3. Velocity step using average acceleration<br>
-              v_new = v + 0.5 * (a + a_new) * dt
-            </div>
+          <div class="derivation-card">
+            <h3>3. Velocity Verlet Integrator</h3>
+            <p>Position is advanced first, acceleration is re-evaluated at the new radius, and velocity updates from the mean acceleration:</p>
+            <div class="math-block">x_new = x + v*dt + 0.5*a*dt^2<br>a_new = -G*M / r_new^2<br>v_new = v + 0.5*(a + a_new)*dt</div>
           </div>
 
-          <div class="glass-panel" style="padding: 1.5rem; border-radius: 0.75rem; background: rgba(255,255,255,0.01); border: 1px solid rgba(255,255,255,0.03);">
-            <h3 style="font-size: 0.95rem; font-weight: 700; color: #fff; margin-bottom: 0.75rem;">4. Simulation Model &amp; Code</h3>
-            <p style="font-size: 0.8rem; color: #94a3b8; line-height: 1.5; margin-bottom: 1rem;">
-              <strong>Assumptions:</strong> The central star mass is infinite compared to the satellites, representing a fixed center of mass (the sun does not wobble). Satellite-to-satellite gravitational interactions are set to zero to avoid complex N-body chaotic disruptions.
-            </p>
-            <div style="margin-top: 1.5rem;">
-              <a href="https://github.com/partofcosmos-site/debanjanbiswas/blob/main/app.js" target="_blank" rel="noreferrer" class="link-pill" style="border-color: rgba(255, 255, 255, 0.15); color: #fff; display: inline-flex; align-items: center; gap: 0.375rem;">
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-                View Sandbox Source Code
-              </a>
-            </div>
+          <div class="derivation-card">
+            <h3>4. Source Code &amp; Assumptions</h3>
+            <p>The central star is treated as fixed unless mutual N-body gravity is toggled on. Hover any orbiting body to read live specific energy and eccentricity.</p>
+            <a href="https://github.com/partofcosmos-site/debanjanbiswas/blob/main/app.js" target="_blank" rel="noreferrer" class="btn-hairline" style="margin-top: 8px;">View app.js on GitHub &rarr;</a>
           </div>
-
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer Layout -->
-  <footer>
-    <div class="footer-content">
-      <p class="copyright">Â© <span id="year-placeholder">2026</span> Debanjan Biswas. All rights reserved.</p>
-      <p class="title-meta">Full Stack Developer &amp; Physics Aspirant</p>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; <span id="year-placeholder">2026</span> Debanjan Biswas</span>
+      <div class="footer-links">
+        <span>PHYSICS &middot; ROBOTICS &middot; OPEN SOFTWARE</span>
+        <a href="lounge.html">Lounge</a>
+        <a href="resume.html">CV</a>
+      </div>
     </div>
   </footer>
 
   <script src="app.js"></script>
   <script>
     document.getElementById("year-placeholder").textContent = new Date().getFullYear();
+    (function() {
+      var root = document.documentElement;
+      var btn = document.getElementById('theme-toggle');
+      var lbl = document.getElementById('theme-label');
+      function syncLabel() {
+        var cur = root.getAttribute('data-theme') || 'paper';
+        if (lbl) lbl.textContent = cur === 'paper' ? 'Paper' : 'Graphite';
+      }
+      syncLabel();
+      if (btn) {
+        btn.addEventListener('click', function() {
+          var next = (root.getAttribute('data-theme') || 'paper') === 'paper' ? 'graphite' : 'paper';
+          root.setAttribute('data-theme', next);
+          localStorage.setItem('db_theme', next);
+          syncLabel();
+        });
+      }
+    })();
   </script>
   <script type="module" src="/cosmos-rambler/rambler-widget.js" data-ws="wss://cosmos-rambler.partofcosmmos.workers.dev/ws/rambler" data-fallback-url="https://dualplane-groq-dict.partofcosmmos.workers.dev" data-lang="en-IN"></script>
 </body>

@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CV | Debanjan Biswas</title>
+  <meta name="description" content="Curriculum Vitae of Debanjan Biswas: Class 11 student in West Bengal working on embedded robotics, orbital modeling, citizen astronomy, and open software.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -17,6 +18,42 @@
 </head>
 <body class="editorial-page cv-page">
 
+  <header class="site-header no-print">
+    <div class="nav-container">
+      <a href="index.html" class="brand-mark">
+        <span class="brand-monogram">DB</span>
+        <span class="brand-name">Debanjan Biswas</span>
+      </a>
+      <nav class="desktop-menu" aria-label="Primary">
+        <a href="index.html" class="nav-link">Index</a>
+        <a href="lab.html" class="nav-link">Orbit Lab</a>
+        <a href="resources.html" class="nav-link">Reading</a>
+        <a href="resume.html" class="nav-link active">CV</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme">
+          <span class="theme-dot"></span>
+          <span id="theme-label">Paper</span>
+        </button>
+        <button type="button" class="mobile-toggle" aria-label="Toggle Menu">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+            <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu">
+      <nav>
+        <a href="index.html" class="mobile-nav-link">Index</a>
+        <a href="lab.html" class="mobile-nav-link">Orbit Lab</a>
+        <a href="resources.html" class="mobile-nav-link">Reading</a>
+        <a href="resume.html" class="mobile-nav-link active">CV</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
   <div class="cv-toolbar no-print">
     <a href="index.html" class="btn-hairline">&larr; Back to Index</a>
     <button type="button" onclick="window.print()" class="btn-ink">Print / Save PDF</button>
@@ -26,10 +63,10 @@
     <header class="cv-head">
       <div>
         <h1 class="cv-name">Debanjan Biswas</h1>
-        <p class="cv-sub">High School Student &middot; Robotics, Physics &amp; Open-Source Software</p>
+        <p class="cv-sub">Class 11 Student (CBSE) &middot; Embedded Robotics, Physics &amp; Open Software</p>
       </div>
       <div class="cv-contacts">
-        <span>West Bengal, India</span>
+        <span>Nadia, West Bengal, India</span>
         <a href="mailto:partofcosmmos@gmail.com">partofcosmmos@gmail.com</a>
         <a href="https://debanjanbiswas.pages.dev" target="_blank" rel="noreferrer">debanjanbiswas.pages.dev</a>
         <a href="https://github.com/partofcosmos-site" target="_blank" rel="noreferrer">github.com/partofcosmos-site</a>
@@ -38,88 +75,144 @@
     </header>
 
     <section class="cv-block">
-      <h2 class="cv-label">01 &mdash; Focus</h2>
-      <p>
-        Class 11 science student working across embedded mechatronics, computational physics, and lightweight web software. Interested in systems where physical hardware, numerical modeling, and clean software interfaces meet.
-      </p>
+      <h2 class="cv-label">01 / Education &amp; Focus</h2>
+      <div class="cv-entry">
+        <div class="cv-entry-top">
+          <strong>The Bandhan School, Aranghata (CBSE)</strong>
+          <span class="mono-tag">Expected Graduation: 2028</span>
+        </div>
+        <div class="cv-entry-role">Class 11 Science Stream (Physics, Chemistry, Mathematics)</div>
+        <ul>
+          <li>WBBSE Madhyamik (Class 10 Board, Feb 2026): 643 / 700 (91.86%). Class 9 Final: 90.86%.</li>
+          <li>EF SET English Certificate: 66 / 100 (C1 Advanced).</li>
+          <li>Primary interests: embedded mechatronics, orbital illumination geometry, and lightweight scientific web tooling.</li>
+        </ul>
+      </div>
     </section>
 
     <section class="cv-block">
-      <h2 class="cv-label">02 &mdash; Research &amp; Engineering</h2>
+      <h2 class="cv-label">02 / Research &amp; Engineering</h2>
 
       <div class="cv-entry">
         <div class="cv-entry-top">
-          <strong>IIT Kharagpur KRITI RISE / i-KITES</strong>
-          <span class="mono-tag">May &ndash; June 2026</span>
-        </div>
-        <div class="cv-entry-role">Residential Summer Program Participant (+ PRAVAH Science Fair)</div>
-        <ul>
-          <li>Completed six-week residential training in mechatronics, Arduino circuit design, and sensor integration.</li>
-          <li>Built an autonomous ultrasonic-sensor robot prototype with a five-member team and presented at PRAVAH.</li>
-        </ul>
-      </div>
-
-      <div class="cv-entry">
-        <div class="cv-entry-top">
-          <strong>SHADOWLINE 4.0 &mdash; Lunar South-Pole Navigator</strong>
+          <strong>SHADOWLINE 4.0: Lunar South-Pole Illumination Navigator</strong>
           <span class="mono-tag">Nov 2026</span>
         </div>
         <div class="cv-entry-role">Project Lead, NASA Space Apps Challenge 2026</div>
         <ul>
-          <li>Designed a Lunar South-Pole illumination and landing-site decision-sensitivity tool backed by JPL Horizons DE440 ephemeris data.</li>
-          <li>Authored technical documentation analyzing solar elevation windows and terrain shadowing tradeoffs.</li>
+          <li>Modeled Lunar South-Pole solar illumination sensitivity across paired 5 m/pixel LOLA DEMs on the Shackleton-de Gerlache Connecting Ridge using JPL Horizons DE440 ephemerides.</li>
+          <li>Implemented Mode A/B solar limb darkening and three-valued Kleene K3 shadow states; authored technical manuscript and defense slides.</li>
         </ul>
       </div>
 
       <div class="cv-entry">
         <div class="cv-entry-top">
-          <strong>Hybrid BCI-Controlled Prosthetic Bionic Arm</strong>
-          <span class="mono-tag">Oct &ndash; Nov 2026</span>
+          <strong>IIT Kharagpur KRITI RISE / i-KITES Summer Program</strong>
+          <span class="mono-tag">May to June 2026</span>
         </div>
-        <div class="cv-entry-role">Student Researcher, NYAS Junior Academy</div>
+        <div class="cv-entry-role">Residential Participant (+ PRAVAH Science Fair)</div>
         <ul>
-          <li>Explored affordable hybrid EEG-EMG sensing concepts, muscle-mechanics modeling, embedded actuation, and FEA structural optimization for a 3D prosthetic arm prototype.</li>
+          <li>Completed six-week residential training in mechatronics, Arduino circuit design, and sensor interfacing.</li>
+          <li>Built the PK13 autonomous IR line-following and ultrasonic obstacle-avoidance robot with a five-member squad and demonstrated it at PRAVAH.</li>
         </ul>
       </div>
 
       <div class="cv-entry">
         <div class="cv-entry-top">
-          <strong>Part of Cosmos &amp; Open Student Software</strong>
-          <span class="mono-tag">2025 &ndash; Present</span>
+          <strong>Hybrid BCI-EMG Prosthetic Bionic Arm Concept</strong>
+          <span class="mono-tag">Oct to Nov 2026</span>
         </div>
-        <div class="cv-entry-role">Creator &amp; Maintainer</div>
+        <div class="cv-entry-role">Student Designer, NYAS Junior Academy</div>
         <ul>
-          <li>Built and deployed free student web tools including Savantix (savantix.pages.dev), Part of Cosmos (partofcosmos.pages.dev), and an interactive Newtonian orbital sandbox.</li>
-          <li>Authored and typeset <em>The Olympiad Biologist</em> series on Amazon KDP and publish physics and engineering videos on YouTube (@part_of_cosmos).</li>
+          <li>Investigated affordable hybrid EEG-EMG sensing concepts, tendon-driven mechanics, introductory 3D CAD geometry, and conceptual FEA structural tradeoffs for prosthetic design.</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-top">
+          <strong>Citizen Astronomy: Pan-STARRS Asteroid Astrometry (XY25_p10)</strong>
+          <span class="mono-tag">2026</span>
+        </div>
+        <div class="cv-entry-role">Independent Contributor</div>
+        <ul>
+          <li>Plate-solved Pan-STARRS FITS frames in Astrometrica against Gaia-DR1 (observatory code F51) and compiled verified 80-column MPCReport observations for 3 candidates (12 observations).</li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-entry-top">
+          <strong>Part of Cosmos, Savantix &amp; Independent Publishing</strong>
+          <span class="mono-tag">2025 to Present</span>
+        </div>
+        <div class="cv-entry-role">Creator &amp; Author</div>
+        <ul>
+          <li>Built and deployed free student web apps on Cloudflare Pages (savantix.pages.dev, partofcosmos.pages.dev) and cross-device Android overlay utilities (InkGlass, CTRL Dock).</li>
+          <li>Authored and self-typeset <em>The Olympiad Biologist</em> (237 pages, Amazon KDP Hardcover, Paperback, and Kindle) and publish physics walkthroughs on YouTube (@part_of_cosmos).</li>
         </ul>
       </div>
     </section>
 
     <section class="cv-block">
-      <h2 class="cv-label">03 &mdash; Recognition &amp; Communities</h2>
+      <h2 class="cv-label">03 / Recognition &amp; Communities</h2>
       <ul>
-        <li><strong>GAAC 2026:</strong> Honors &amp; International Team Rank #48 (Global Astronomy &amp; Astrophysics Competition).</li>
-        <li><strong>Citizen Astronomy:</strong> Asteroid plate-solving with Astrometrica on Pan-STARRS datasets.</li>
+        <li><strong>GAAC 2026:</strong> Honors medalist and International Team Rank #48 (Global Astronomy &amp; Astrophysics Competition).</li>
         <li><strong>NMMS Scholar (2023):</strong> National Means-cum-Merit Scholarship recipient, Government of India.</li>
-        <li><strong>Communities:</strong> NSRI Research Community, Synthica Research Community, Hack Club Global Developer Network.</li>
+        <li><strong>Competitions &amp; Communities:</strong> OPhO 2026, Panini Linguistics Olympiad, Indian Space Month Quiz 2026; NSRI, Synthica, and Hack Club.</li>
       </ul>
     </section>
 
     <section class="cv-block">
-      <h2 class="cv-label">04 &mdash; Technical Stack</h2>
+      <h2 class="cv-label">04 / Technical Baseline</h2>
       <div class="cv-skills-grid">
         <div>
-          <span class="mono-tag">LANGUAGES &amp; HARDWARE</span>
-          <p>Python, C, C++, JavaScript, TypeScript, SQL, LaTeX, Arduino / Mechatronics</p>
+          <span class="mono-tag">HARDWARE &amp; CAD</span>
+          <p>Arduino, IR &amp; ultrasonic sensing, motor drivers, basic PCB layout, introductory 3D CAD</p>
         </div>
         <div>
-          <span class="mono-tag">WEB &amp; SCIENTIFIC TOOLS</span>
-          <p>HTML5, CSS3, Three.js, Cloudflare Pages &amp; Workers, JPL Horizons DE440, Astrometrica, Git, Linux</p>
+          <span class="mono-tag">SOFTWARE &amp; WEB</span>
+          <p>Python, HTML5, CSS3, JavaScript, Three.js, Cloudflare Pages &amp; Workers, LaTeX, Git, Linux</p>
+        </div>
+        <div>
+          <span class="mono-tag">SCIENTIFIC &amp; STUDYING</span>
+          <p>Astrometrica (Gaia-DR1), JPL Horizons DE440, foundational embedded C/C++</p>
         </div>
       </div>
     </section>
   </article>
 
+  <footer class="site-footer no-print">
+    <div class="footer-inner">
+      <span>&copy; <span id="year-placeholder">2026</span> Debanjan Biswas</span>
+      <div class="footer-links">
+        <span>PHYSICS &middot; ROBOTICS &middot; OPEN SOFTWARE</span>
+        <a href="lounge.html">Lounge</a>
+        <a href="index.html">Index</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    document.getElementById("year-placeholder").textContent = new Date().getFullYear();
+    (function() {
+      var root = document.documentElement;
+      var btn = document.getElementById('theme-toggle');
+      var lbl = document.getElementById('theme-label');
+      function syncLabel() {
+        var cur = root.getAttribute('data-theme') || 'paper';
+        if (lbl) lbl.textContent = cur === 'paper' ? 'Paper' : 'Graphite';
+      }
+      syncLabel();
+      if (btn) {
+        btn.addEventListener('click', function() {
+          var next = (root.getAttribute('data-theme') || 'paper') === 'paper' ? 'graphite' : 'paper';
+          root.setAttribute('data-theme', next);
+          localStorage.setItem('db_theme', next);
+          syncLabel();
+        });
+      }
+    })();
+  </script>
   <script type="module" src="/cosmos-rambler/rambler-widget.js" data-ws="wss://cosmos-rambler.partofcosmmos.workers.dev/ws/rambler" data-fallback-url="https://dualplane-groq-dict.partofcosmmos.workers.dev" data-lang="en-IN"></script>
 </body>
 </html>
