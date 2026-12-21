@@ -1,43 +1,38 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="paper">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Debanjan Biswas | Physics, Robotics &amp; Scientific Software</title>
-  <meta name="description" content="Debanjan Biswas, Class 11 student in West Bengal building embedded robotics, Lunar South-Pole illumination tools, citizen astronomy astrometry, and open student software.">
+  <title>Debanjan Biswas</title>
+  <meta name="description" content="Debanjan Biswas: high school student in West Bengal working on robotics, physics, and open student software.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>
     (function(){
       var t = localStorage.getItem('db_theme');
-      if (t === 'graphite' || t === 'paper') document.documentElement.setAttribute('data-theme', t);
+      if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
     })();
   </script>
 </head>
-<body class="editorial-page">
+<body>
 
   <header class="site-header">
     <div class="nav-container">
-      <a href="index.html" class="brand-mark">
-        <span class="brand-monogram">DB</span>
-        <span class="brand-name">Debanjan Biswas</span>
-      </a>
-      <nav class="desktop-menu" aria-label="Primary">
-        <a href="index.html" class="nav-link active">Index</a>
-        <a href="lab.html" class="nav-link">Orbit Lab</a>
-        <a href="resources.html" class="nav-link">Reading</a>
-        <a href="resume.html" class="nav-link">CV</a>
-        <a href="contact.html" class="nav-link">Contact</a>
-      </nav>
-      <div class="nav-actions">
-        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme" title="Switch Paper / Graphite theme">
-          <span class="theme-dot"></span>
-          <span id="theme-label">Paper</span>
+      <a href="index.html" class="brand-mark">Debanjan Biswas</a>
+      <div class="nav-right">
+        <nav class="desktop-menu" aria-label="Primary">
+          <a href="lab.html" class="nav-link">Orbit Lab</a>
+          <a href="resources.html" class="nav-link">Reading</a>
+          <a href="resume.html" class="nav-link">CV</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         </button>
         <button type="button" class="mobile-toggle" aria-label="Toggle Menu">
-          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
             <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"></path>
           </svg>
         </button>
@@ -45,7 +40,7 @@
     </div>
     <div class="mobile-menu">
       <nav>
-        <a href="index.html" class="mobile-nav-link active">Index</a>
+        <a href="index.html" class="mobile-nav-link active">Home</a>
         <a href="lab.html" class="mobile-nav-link">Orbit Lab</a>
         <a href="resources.html" class="mobile-nav-link">Reading</a>
         <a href="resume.html" class="mobile-nav-link">CV</a>
@@ -54,396 +49,124 @@
     </div>
   </header>
 
-  <main class="editorial-shell">
+  <main class="page-shell">
 
-    <!-- HERO SPREAD: Asymmetric Editorial + Interactive SHADOWLINE 4.0 / Keplerian Instrument -->
-    <section class="hero-band">
-      <div class="hero-copy">
-        <div class="meta-kicker">
-          <span class="status-dot"></span>
-          <span>WEST BENGAL, INDIA</span>
-          <span class="meta-sep">/</span>
-          <span>CLASS 11 (CBSE)</span>
-          <span class="meta-sep">/</span>
-          <span>RSI-INDIA 2027 APPLICANT</span>
-        </div>
-
-        <h1 class="display-title">
-          Hardware, orbital geometry, and <em>useful software</em> built from the ground up.
-        </h1>
-
-        <p class="lead-copy">
-          I am Debanjan Biswas. I study physics, prototype embedded robotics circuits, model Lunar South-Pole illumination tradeoffs, and build lightweight student web tools under Part of Cosmos. Most of my projects begin by taking a real physical or computational bottleneck apart and testing a simpler way to solve it.
-        </p>
-
-        <div class="action-strip">
-          <a href="resume.html" class="btn-ink">
-            Read Full CV
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-          <a href="lab.html" class="btn-hairline">Open Orbit Lab</a>
-          <a href="https://github.com/partofcosmos-site" target="_blank" rel="noreferrer" class="btn-hairline">GitHub</a>
-          <a href="https://youtube.com/@part_of_cosmos" target="_blank" rel="noreferrer" class="btn-hairline">YouTube</a>
-        </div>
-
-        <div class="telemetry-strip" aria-label="Verified highlights">
-          <div class="telemetry-cell">
-            <span class="telemetry-val">5 m/px</span>
-            <span class="telemetry-lbl">SHADOWLINE 4.0 LOLA DEM resolution</span>
-          </div>
-          <div class="telemetry-cell">
-            <span class="telemetry-val">6 Weeks</span>
-            <span class="telemetry-lbl">IIT Kharagpur KRITI mechatronics cohort</span>
-          </div>
-          <div class="telemetry-cell">
-            <span class="telemetry-val">#48 Global</span>
-            <span class="telemetry-lbl">GAAC 2026 Honors &amp; team medal</span>
-          </div>
-          <div class="telemetry-cell">
-            <span class="telemetry-val">237 Pages</span>
-            <span class="telemetry-lbl">Published KDP biophysics treatise</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Dual-Mode Scientific Instrument: SHADOWLINE 4.0 Solar Horizon & Keplerian Trace -->
-      <figure class="hero-instrument" aria-label="Interactive SHADOWLINE 4.0 and Keplerian telemetry instrument">
-        <div class="instrument-tabs" role="tablist" aria-label="Instrument mode">
-          <div class="inst-tab-group">
-            <button type="button" class="inst-tab active" role="tab" aria-selected="true" data-inst-mode="lunar">SHADOWLINE 89.5&deg;S</button>
-            <button type="button" class="inst-tab" role="tab" aria-selected="false" data-inst-mode="kepler">Keplerian Trace</button>
-          </div>
-          <span class="mono-tag" id="inst-fig-code">FIG 01</span>
-        </div>
-
-        <div class="instrument-head">
-          <span class="mono-tag" id="inst-status-wrap" style="display:inline-flex;align-items:center;gap:6px;">
-            <span class="status-dot" id="inst-status-dot"></span>
-            <span id="inst-status-text">K3: ILLUMINATED</span>
-          </span>
-          <span class="mono-val" id="inst-readout">el = 1.54&deg; &middot; duty = 72%</span>
-        </div>
-
-        <div class="instrument-stage">
-          <canvas id="hero-workbench" width="520" height="325"></canvas>
-        </div>
-
-        <div class="instrument-controls">
-          <div class="inst-slider-wrap">
-            <div class="inst-slider-meta">
-              <span id="inst-slider-label">Solar Elevation (&alpha;)</span>
-              <span id="inst-slider-val" class="mono-val">1.54&deg;</span>
-            </div>
-            <input type="range" id="inst-range" class="inst-range" min="0" max="600" value="154" aria-label="Adjust instrument parameter">
-          </div>
-          <a href="lab.html" class="inline-arrow">Full Lab &rarr;</a>
-        </div>
-
-        <figcaption class="instrument-foot">
-          <span id="inst-caption">Connecting Ridge cross-section: drag slider or pointer to test grazing solar shadow cones.</span>
-        </figcaption>
-      </figure>
-    </section>
-
-    <!-- 01 / SELECTED RESEARCH & ENGINEERING DOSSIERS -->
-    <section class="ledger-section" id="work">
-      <div class="section-rail">
-        <span class="section-index">01</span>
-        <h2 class="section-heading">Research &amp; Engineering</h2>
-        <p class="section-note">Verified hardware builds, orbital modeling, citizen astronomy, and open tools. Click any dossier to inspect methodology and links.</p>
-      </div>
-
-      <div>
-        <div class="filter-bar" role="tablist" aria-label="Filter projects by domain">
-          <button type="button" class="filter-tab active" data-filter="all">All (6)</button>
-          <button type="button" class="filter-tab" data-filter="space">Space &amp; Physics</button>
-          <button type="button" class="filter-tab" data-filter="robotics">Robotics &amp; Bio</button>
-          <button type="button" class="filter-tab" data-filter="systems">Systems &amp; Web</button>
-          <button type="button" class="filter-tab" data-filter="publishing">Publishing</button>
-        </div>
-
-        <div class="ledger-rows" id="project-ledger">
-          <article class="ledger-row" data-cat="space">
-            <div class="row-meta">
-              <span class="mono-tag">2026 &middot; SPACE APPS</span>
-              <span class="row-domain">Planetary Ephemeris</span>
-            </div>
-            <div class="row-body">
-              <h3>SHADOWLINE 4.0: Lunar South-Pole Illumination Navigator</h3>
-              <p>Decision-sensitivity model comparing paired 5 m/pixel LOLA Digital Elevation Models on the Shackleton-de Gerlache Connecting Ridge against JPL Horizons DE440 solar ephemerides and Kleene K3 shadow states.</p>
-              <div class="row-specs">
-                <span>JPL DE440</span>
-                <span>5 m/px LOLA DEM</span>
-                <span>Kleene K3 Logic</span>
-                <span>Mode A/B Limb Darkening</span>
-              </div>
-            </div>
-            <div class="row-links">
-              <button type="button" class="dossier-trigger" data-dossier="shadowline">Inspect Dossier</button>
-              <a href="lab.html" class="row-link">Orbit Lab &rarr;</a>
-            </div>
-          </article>
-
-          <article class="ledger-row" data-cat="robotics">
-            <div class="row-meta">
-              <span class="mono-tag">2026 &middot; IIT KGP</span>
-              <span class="row-domain">Embedded Mechatronics</span>
-            </div>
-            <div class="row-body">
-              <h3>PK13 Autonomous Obstacle &amp; Line-Following Robot</h3>
-              <p>Six-week residential mechatronics build during IIT Kharagpur KRITI RISE / i-KITES. Engineered Arduino motor-driver control loops with IR line arrays and ultrasonic obstacle sensing in a five-member squad.</p>
-              <div class="row-specs">
-                <span>Arduino</span>
-                <span>IR + Ultrasonic</span>
-                <span>Basic PCB &amp; CAD</span>
-                <span>PRAVAH Science Fair</span>
-              </div>
-            </div>
-            <div class="row-links">
-              <button type="button" class="dossier-trigger" data-dossier="pk13">Inspect Dossier</button>
-              <a href="resume.html" class="row-link">CV Entry &rarr;</a>
-            </div>
-          </article>
-
-          <article class="ledger-row" data-cat="robotics">
-            <div class="row-meta">
-              <span class="mono-tag">2026 &middot; NYAS</span>
-              <span class="row-domain">Biomechatronics Concept</span>
-            </div>
-            <div class="row-body">
-              <h3>Hybrid BCI-EMG Prosthetic Bionic Arm Architecture</h3>
-              <p>Student design investigation for the New York Academy of Sciences Junior Academy exploring low-cost hybrid EEG-EMG sensing concepts, tendon-driven mechanics, basic 3D CAD geometry, and structural FEA tradeoffs.</p>
-              <div class="row-specs">
-                <span>Concept Design</span>
-                <span>EEG-EMG Tradeoffs</span>
-                <span>3D CAD + FEA</span>
-              </div>
-            </div>
-            <div class="row-links">
-              <button type="button" class="dossier-trigger" data-dossier="bci">Inspect Dossier</button>
-            </div>
-          </article>
-
-          <article class="ledger-row" data-cat="space">
-            <div class="row-meta">
-              <span class="mono-tag">2026 &middot; ASTROMETRY</span>
-              <span class="row-domain">Citizen Astronomy</span>
-            </div>
-            <div class="row-body">
-              <h3>Pan-STARRS Asteroid Plate-Solving (XY25_p10)</h3>
-              <p>Reduced Pan-STARRS FITS image sequences in Astrometrica calibrated against Gaia-DR1 (MPC observatory code F51), compiling verified 80-column MPCReport astrometry across three moving-object candidates.</p>
-              <div class="row-specs">
-                <span>Astrometrica</span>
-                <span>Gaia-DR1 / F51</span>
-                <span>3 Candidates, 12 Obs</span>
-                <span>GAAC #48</span>
-              </div>
-            </div>
-            <div class="row-links">
-              <button type="button" class="dossier-trigger" data-dossier="astrometry">Inspect Dossier</button>
-            </div>
-          </article>
-
-          <article class="ledger-row" data-cat="systems">
-            <div class="row-meta">
-              <span class="mono-tag">2025&ndash;26 &middot; SYSTEMS</span>
-              <span class="row-domain">Cross-Device &amp; Web</span>
-            </div>
-            <div class="row-body">
-              <h3>DualPlane Tools, InkGlass, CTRL Dock &amp; Savantix</h3>
-              <p>Local-first workstation and Android utilities alongside free Cloudflare Pages student web apps. Includes InkGlass screen-annotation overlays, CTRL Dock hardware shortcuts, and Savantix study tracking.</p>
-              <div class="row-specs">
-                <span>Cloudflare Pages</span>
-                <span>Android Overlays</span>
-                <span>Python + JS</span>
-              </div>
-            </div>
-            <div class="row-links">
-              <button type="button" class="dossier-trigger" data-dossier="systems">Inspect Dossier</button>
-              <a href="https://savantix.pages.dev" target="_blank" rel="noreferrer" class="row-link">Savantix &rarr;</a>
-            </div>
-          </article>
-
-          <article class="ledger-row" data-cat="publishing">
-            <div class="row-meta">
-              <span class="mono-tag">2025&ndash;26 &middot; BOOKS</span>
-              <span class="row-domain">Independent Publishing</span>
-            </div>
-            <div class="row-body">
-              <h3>The Olympiad Biologist &amp; Part of Cosmos</h3>
-              <p>Self-typeset 237-page quantitative biophysics and cellular kinetics study volume published on Amazon KDP (Hardcover, Paperback, Kindle), paired with open student resources and physics breakdowns on YouTube.</p>
-              <div class="row-specs">
-                <span>237 Pages</span>
-                <span>Amazon KDP</span>
-                <span>Part of Cosmos Portal</span>
-              </div>
-            </div>
-            <div class="row-links">
-              <button type="button" class="dossier-trigger" data-dossier="books">Inspect Dossier</button>
-              <a href="https://www.amazon.com/author/partofcosmos" target="_blank" rel="noreferrer" class="row-link">Amazon &rarr;</a>
-            </div>
-          </article>
-        </div>
+    <section class="intro">
+      <h1>Debanjan Biswas</h1>
+      <p>
+        High school student in West Bengal, India. I study physics, build introductory embedded robotics and small scientific web tools, and maintain open study resources under <a href="https://partofcosmos.pages.dev" target="_blank" rel="noreferrer" class="inline-link">Part of Cosmos</a>.
+      </p>
+      <p>
+        I like taking mechanical and software systems apart to see how they behave, then building smaller versions I can actually test.
+      </p>
+      <div class="link-row">
+        <a href="resume.html">CV</a>
+        <a href="https://github.com/partofcosmos-site" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://youtube.com/@part_of_cosmos" target="_blank" rel="noreferrer">YouTube</a>
+        <a href="https://www.linkedin.com/in/debanjan00/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://www.amazon.com/author/partofcosmos" target="_blank" rel="noreferrer">Books</a>
+        <a href="contact.html">Contact</a>
       </div>
     </section>
 
-    <!-- 02 / PROGRAMS, COMPETITIONS & VERIFIED RECORDS -->
-    <section class="ledger-section" id="records">
-      <div class="section-rail">
-        <span class="section-index">02</span>
-        <h2 class="section-heading">Programs &amp; Records</h2>
-        <p class="section-note">Documented academic milestones, residential cohorts, and research communities.</p>
-      </div>
+    <section class="content-section">
+      <h2 class="section-label">Projects</h2>
+      <div class="item-list">
 
-      <div class="spec-table">
-        <div class="spec-row">
-          <span class="spec-year">2026</span>
-          <div class="spec-main">
-            <strong>IIT Kharagpur KRITI RISE / i-KITES Summer Program</strong>
-            <span>Six-week residential cohort (May to June 2026) covering mechatronics, Arduino circuit design, and a five-member autonomous ultrasonic-sensor robot presented at the PRAVAH Science Fair.</span>
+        <article class="item-row">
+          <h3 class="item-title">SHADOWLINE 4.0</h3>
+          <span class="item-meta">In development</span>
+          <p class="item-desc">
+            Overview of an ongoing Lunar South-Pole illumination study exploring how grazing solar elevation and terrain elevation uncertainty affect landing-site visibility near the Shackleton-de Gerlache Connecting Ridge. Currently in early development.
+          </p>
+          <div class="item-sublinks">
+            <a href="lab.html">Newtonian Orbit Lab</a>
+            <a href="https://github.com/partofcosmos-site" target="_blank" rel="noreferrer">GitHub</a>
           </div>
-        </div>
-        <div class="spec-row">
-          <span class="spec-year">2026</span>
-          <div class="spec-main">
-            <strong>Global Astronomy &amp; Astrophysics Competition (GAAC 2026)</strong>
-            <span>Honors medalist and International Team Rank #48, complemented by Pan-STARRS citizen astronomy plate-solving in Astrometrica.</span>
-          </div>
-        </div>
-        <div class="spec-row">
-          <span class="spec-year">2026</span>
-          <div class="spec-main">
-            <strong>NASA Space Apps Challenge 2026</strong>
-            <span>Project lead for SHADOWLINE 4.0, authoring the technical paper and defense deck on Lunar South-Pole illumination sensitivity.</span>
-          </div>
-        </div>
-        <div class="spec-row">
-          <span class="spec-year">2026</span>
-          <div class="spec-main">
-            <strong>WBBSE Madhyamik (91.86%) &amp; EF SET English (C1 Advanced)</strong>
-            <span>Scored 643 / 700 in West Bengal Board Class 10 examinations (Feb 2026) and 66 / 100 (C1 Advanced) on EF SET; currently Class 11 (CBSE) at The Bandhan School, Aranghata.</span>
-          </div>
-        </div>
-        <div class="spec-row">
-          <span class="spec-year">2026</span>
-          <div class="spec-main">
-            <strong>NSRI, Synthica, Hack Club &amp; National Contests</strong>
-            <span>Active participant in student research and maker communities; participated in OPhO 2026, Panini Linguistics Olympiad, and Indian Space Month Quiz 2026.</span>
-          </div>
-        </div>
-        <div class="spec-row">
-          <span class="spec-year">2023</span>
-          <div class="spec-main">
-            <strong>National Means-cum-Merit Scholarship (NMMS)</strong>
-            <span>Merit scholarship recipient, Ministry of Education, Government of India.</span>
-          </div>
-        </div>
-      </div>
-    </section>
+        </article>
 
-    <!-- 03 / HONEST TECHNICAL BASELINE -->
-    <section class="ledger-section" id="baseline">
-      <div class="section-rail">
-        <span class="section-index">03</span>
-        <h2 class="section-heading">Technical Baseline</h2>
-        <p class="section-note">What I can build independently today versus areas I am actively studying.</p>
-      </div>
+        <article class="item-row">
+          <h3 class="item-title">PK13 Autonomous Robot</h3>
+          <span class="item-meta">2026</span>
+          <p class="item-desc">
+            Arduino-based IR line-following and ultrasonic obstacle-avoidance robot built with a five-member team during the six-week residential IIT Kharagpur KRITI RISE / i-KITES summer program and shown at the PRAVAH Science Fair.
+          </p>
+        </article>
 
-      <div class="baseline-grid">
-        <div class="baseline-col">
-          <span class="mono-tag">01 / HARDWARE</span>
-          <h3>Embedded &amp; CAD</h3>
-          <ul>
-            <li>Arduino UNO / Nano sensor wiring and motor-driver control</li>
-            <li>IR line-tracking and ultrasonic obstacle-avoidance loops</li>
-            <li>Basic PCB schematic layout and introductory 3D CAD modeling</li>
-            <li>Hands-on breadboarding, multimeter debugging, and mechanical assembly</li>
-          </ul>
-        </div>
-        <div class="baseline-col">
-          <span class="mono-tag">02 / SOFTWARE</span>
-          <h3>Web &amp; Scientific Tools</h3>
-          <ul>
-            <li>Python scripting for data pipelines, plotting, and automation</li>
-            <li>HTML5, CSS3, JavaScript, Canvas/Three.js, Cloudflare Pages &amp; Workers</li>
-            <li>Astrometrica plate-solving (Gaia-DR1) and JPL Horizons ephemeris queries</li>
-            <li>LaTeX technical typesetting, Git workflows, and Linux CLI</li>
-          </ul>
-        </div>
-        <div class="baseline-col">
-          <span class="mono-tag">03 / IN PROGRESS</span>
-          <h3>Active Exploration</h3>
-          <ul>
-            <li>Foundational C/C++ for embedded microcontrollers</li>
-            <li>Numerical orbital mechanics and symplectic integration</li>
-            <li>Signal acquisition tradeoffs in low-cost EEG/EMG hardware</li>
-            <li>Multi-agent orchestration and local-first developer utilities</li>
-          </ul>
-        </div>
+        <article class="item-row">
+          <h3 class="item-title">Hybrid BCI Prosthetic Arm Concept</h3>
+          <span class="item-meta">2026</span>
+          <p class="item-desc">
+            Early-stage student design study with the NYAS Junior Academy exploring low-cost hybrid EEG-EMG sensing ideas, tendon-driven mechanics, and basic 3D CAD geometry.
+          </p>
+        </article>
+
+        <article class="item-row">
+          <h3 class="item-title"><a href="https://savantix.pages.dev" target="_blank" rel="noreferrer">Savantix</a> &amp; <a href="https://partofcosmos.pages.dev" target="_blank" rel="noreferrer">Part of Cosmos</a></h3>
+          <span class="item-meta">2025-2026</span>
+          <p class="item-desc">
+            Free, fast student study web apps hosted on Cloudflare Pages, paired with physics and engineering walkthroughs on YouTube.
+          </p>
+          <div class="item-sublinks">
+            <a href="https://savantix.pages.dev" target="_blank" rel="noreferrer">savantix.pages.dev</a>
+            <a href="https://partofcosmos.pages.dev" target="_blank" rel="noreferrer">partofcosmos.pages.dev</a>
+            <a href="https://youtube.com/@part_of_cosmos" target="_blank" rel="noreferrer">@part_of_cosmos</a>
+          </div>
+        </article>
+
+        <article class="item-row">
+          <h3 class="item-title"><a href="https://www.amazon.com/author/partofcosmos" target="_blank" rel="noreferrer">The Olympiad Biologist</a></h3>
+          <span class="item-meta">2025-2026</span>
+          <p class="item-desc">
+            Self-typeset STEM study books published on Amazon KDP (Hardcover, Paperback, and Kindle) covering quantitative biophysics, cellular kinetics, and structured problem solving.
+          </p>
+        </article>
+
       </div>
     </section>
 
-    <!-- 04 / ELSEWHERE -->
-    <section class="ledger-section last-section">
-      <div class="section-rail">
-        <span class="section-index">04</span>
-        <h2 class="section-heading">Elsewhere</h2>
-        <p class="section-note">Source repositories, video demos, study notes, and direct contact.</p>
-      </div>
-
-      <div class="directory-strip">
-        <a href="https://github.com/partofcosmos-site" target="_blank" rel="noreferrer" class="dir-item">
-          <span class="mono-tag">CODE</span>
-          <strong>GitHub</strong>
-          <span>@partofcosmos-site</span>
-        </a>
-        <a href="https://youtube.com/@part_of_cosmos" target="_blank" rel="noreferrer" class="dir-item">
-          <span class="mono-tag">VIDEO</span>
-          <strong>YouTube</strong>
-          <span>@part_of_cosmos</span>
-        </a>
-        <a href="https://www.linkedin.com/in/debanjan00/" target="_blank" rel="noreferrer" class="dir-item">
-          <span class="mono-tag">PROFILE</span>
-          <strong>LinkedIn</strong>
-          <span>/in/debanjan00</span>
-        </a>
-        <a href="https://www.amazon.com/author/partofcosmos" target="_blank" rel="noreferrer" class="dir-item">
-          <span class="mono-tag">BOOKS</span>
-          <strong>Amazon KDP</strong>
-          <span>Author Page</span>
-        </a>
-        <a href="resources.html" class="dir-item">
-          <span class="mono-tag">NOTES</span>
-          <strong>Reading &amp; Notes</strong>
-          <span>Physics &amp; Math</span>
-        </a>
-        <a href="contact.html" class="dir-item">
-          <span class="mono-tag">DIRECT</span>
-          <strong>Contact</strong>
-          <span>partofcosmmos@gmail.com</span>
-        </a>
+    <section class="content-section">
+      <h2 class="section-label">Programs &amp; Recognition</h2>
+      <div class="record-list">
+        <div class="record-row">
+          <span class="record-year">2026</span>
+          <div class="record-body">
+            <strong>IIT Kharagpur KRITI RISE / i-KITES</strong>
+            <p>Six-week residential summer cohort in mechatronics, Arduino circuits, and sensor-driven robotics.</p>
+          </div>
+        </div>
+        <div class="record-row">
+          <span class="record-year">2026</span>
+          <div class="record-body">
+            <strong>GAAC 2026 &amp; Citizen Astronomy</strong>
+            <p>Global Astronomy &amp; Astrophysics Competition Honors (International Team #48) and Pan-STARRS asteroid plate-solving in Astrometrica.</p>
+          </div>
+        </div>
+        <div class="record-row">
+          <span class="record-year">2026</span>
+          <div class="record-body">
+            <strong>Communities</strong>
+            <p>NSRI, Synthica, and Hack Club.</p>
+          </div>
+        </div>
+        <div class="record-row">
+          <span class="record-year">2023</span>
+          <div class="record-body">
+            <strong>NMMS Scholar</strong>
+            <p>National Means-cum-Merit Scholarship recipient, Government of India.</p>
+          </div>
+        </div>
       </div>
     </section>
 
   </main>
 
-  <!-- Slide-Over Technical Dossier Drawer -->
-  <div class="drawer-backdrop" id="drawer-backdrop" aria-hidden="true"></div>
-  <aside class="dossier-drawer" id="dossier-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
-    <div class="drawer-head">
-      <span class="mono-tag" id="drawer-kicker">DOSSIER</span>
-      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close dossier">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6L6 18M6 6l12 12"/></svg>
-      </button>
-    </div>
-    <div class="drawer-body" id="drawer-body"></div>
-  </aside>
-
   <footer class="site-footer">
     <div class="footer-inner">
       <span>&copy; <span id="year-placeholder">2026</span> Debanjan Biswas</span>
       <div class="footer-links">
-        <span>PHYSICS &middot; ROBOTICS &middot; OPEN SOFTWARE</span>
+        <a href="lab.html">Orbit Lab</a>
+        <a href="resources.html">Reading</a>
         <a href="lounge.html">Lounge</a>
         <a href="resume.html">CV</a>
       </div>
@@ -453,484 +176,16 @@
   <script src="app.js"></script>
   <script>
     document.getElementById("year-placeholder").textContent = new Date().getFullYear();
-
-    // Theme toggle (Warm Architectural Paper <-> Neutral Graphite)
     (function() {
       var root = document.documentElement;
       var btn = document.getElementById('theme-toggle');
-      var lbl = document.getElementById('theme-label');
-      function syncLabel() {
-        var cur = root.getAttribute('data-theme') || 'paper';
-        if (lbl) lbl.textContent = cur === 'paper' ? 'Paper' : 'Graphite';
-      }
-      syncLabel();
       if (btn) {
         btn.addEventListener('click', function() {
-          var next = (root.getAttribute('data-theme') || 'paper') === 'paper' ? 'graphite' : 'paper';
+          var next = (root.getAttribute('data-theme') || 'light') === 'light' ? 'dark' : 'light';
           root.setAttribute('data-theme', next);
           localStorage.setItem('db_theme', next);
-          syncLabel();
         });
       }
-    })();
-
-    // Dual-Mode Scientific Instrument (SHADOWLINE 4.0 Lunar South-Pole Cross-Section + Keplerian Trace)
-    (function() {
-      var canvas = document.getElementById('hero-workbench');
-      if (!canvas) return;
-      var ctx = canvas.getContext('2d');
-      var dpr = Math.min(window.devicePixelRatio || 1, 2);
-      var W = 520, H = 325;
-      canvas.width = W * dpr;
-      canvas.height = H * dpr;
-      ctx.scale(dpr, dpr);
-
-      var mode = 'lunar';
-      var rangeEl = document.getElementById('inst-range');
-      var sliderLabel = document.getElementById('inst-slider-label');
-      var sliderVal = document.getElementById('inst-slider-val');
-      var readout = document.getElementById('inst-readout');
-      var statusText = document.getElementById('inst-status-text');
-      var statusDot = document.getElementById('inst-status-dot');
-      var caption = document.getElementById('inst-caption');
-      var figCode = document.getElementById('inst-fig-code');
-
-      var solarElevDeg = 1.54;
-      var ecc = 0.42;
-      var meanAnom = 0;
-
-      // Normalized Connecting Ridge elevation profile (5m/px LOLA schematic cross-section)
-      var ridgePts = [
-        [0.00, 0.72], [0.07, 0.69], [0.14, 0.56], [0.22, 0.44],
-        [0.29, 0.40], [0.36, 0.49], [0.43, 0.67], [0.51, 0.78],
-        [0.59, 0.74], [0.66, 0.52], [0.73, 0.36], [0.80, 0.41],
-        [0.88, 0.60], [0.94, 0.71], [1.00, 0.75]
-      ];
-      var siteIdx = 10; // High Connecting Ridge candidate site (0.73, 0.36)
-
-      function setMode(nextMode) {
-        mode = nextMode;
-        document.querySelectorAll('.inst-tab').forEach(function(b) {
-          var active = b.getAttribute('data-inst-mode') === mode;
-          b.classList.toggle('active', active);
-          b.setAttribute('aria-selected', active ? 'true' : 'false');
-        });
-        if (mode === 'lunar') {
-          rangeEl.min = 0; rangeEl.max = 600; rangeEl.value = Math.round(solarElevDeg * 100);
-          sliderLabel.textContent = 'Solar Elevation (alpha)';
-          figCode.textContent = 'FIG 01';
-          caption.textContent = 'Connecting Ridge cross-section: drag slider or pointer to test grazing solar shadow cones.';
-        } else {
-          rangeEl.min = 8; rangeEl.max = 75; rangeEl.value = Math.round(ecc * 100);
-          sliderLabel.textContent = 'Orbital Eccentricity (e)';
-          figCode.textContent = 'FIG 02';
-          caption.textContent = 'Keplerian two-body trace: drag slider or pointer to perturb eccentricity around focus.';
-        }
-      }
-
-      document.querySelectorAll('.inst-tab').forEach(function(b) {
-        b.addEventListener('click', function() { setMode(b.getAttribute('data-inst-mode')); });
-      });
-
-      rangeEl.addEventListener('input', function() {
-        var v = Number(rangeEl.value);
-        if (mode === 'lunar') solarElevDeg = v / 100;
-        else ecc = v / 100;
-      });
-
-      canvas.addEventListener('mousemove', function(ev) {
-        var rect = canvas.getBoundingClientRect();
-        var nx = Math.max(0, Math.min(1, (ev.clientX - rect.left) / rect.width));
-        if (mode === 'lunar') {
-          solarElevDeg = nx * 6.0;
-          rangeEl.value = Math.round(solarElevDeg * 100);
-        } else {
-          ecc = 0.08 + nx * 0.67;
-          rangeEl.value = Math.round(ecc * 100);
-        }
-      });
-
-      function solveKepler(M, eVal) {
-        var E = M;
-        for (var i = 0; i < 5; i++) E = E - (E - eVal * Math.sin(E) - M) / (1 - eVal * Math.cos(E));
-        return E;
-      }
-
-      function render() {
-        var isDark = document.documentElement.getAttribute('data-theme') === 'graphite';
-        var ink = isDark ? '#f4f4f5' : '#141413';
-        var muted = isDark ? 'rgba(244,244,245,0.28)' : 'rgba(20,20,19,0.28)';
-        var grid = isDark ? 'rgba(244,244,245,0.08)' : 'rgba(20,20,19,0.09)';
-        var terrainFill = isDark ? '#1d1d22' : '#dedbd2';
-        var shadowFill = isDark ? 'rgba(0,0,0,0.52)' : 'rgba(20,20,19,0.14)';
-        var accent = isDark ? '#fb923c' : '#ea580c';
-
-        ctx.clearRect(0, 0, W, H);
-
-        // Subtle technical coordinate grid
-        ctx.strokeStyle = grid;
-        ctx.lineWidth = 1;
-        for (var gx = 52; gx < W; gx += 52) {
-          ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, H); ctx.stroke();
-        }
-        for (var gy = 54; gy < H; gy += 54) {
-          ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(W, gy); ctx.stroke();
-        }
-
-        if (mode === 'lunar') {
-          // Convert solar elevation (0..6 deg) to exaggerated visual slope for clear geometric intuition
-          var rad = (solarElevDeg * 4.2) * Math.PI / 180;
-          var slope = Math.tan(rad);
-
-          // Sample terrain height y(x) in canvas coords (smaller y = higher elevation)
-          var pts = ridgePts.map(function(p) { return [p[0] * W, p[1] * H]; });
-
-          // Compute grazing shadow rays from left-hand sun across terrain peaks
-          var maxShadowY = new Array(pts.length);
-          var litCount = 0;
-          for (var i = 0; i < pts.length; i++) {
-            var px = pts[i][0], py = pts[i][1];
-            var rayY = py;
-            for (var j = 0; j < i; j++) {
-              var dx = px - pts[j][0];
-              var castY = pts[j][1] + dx * slope;
-              if (castY < rayY) rayY = castY;
-            }
-            maxShadowY[i] = rayY;
-            if (py <= rayY + 1.5) litCount++;
-          }
-
-          // Draw grazing solar rays
-          ctx.strokeStyle = isDark ? 'rgba(251,146,60,0.38)' : 'rgba(234,88,12,0.34)';
-          ctx.lineWidth = 1;
-          ctx.setLineDash([4, 4]);
-          for (var r = 0; r < 5; r++) {
-            var startY = 34 + r * 36;
-            ctx.beginPath();
-            ctx.moveTo(0, startY);
-            ctx.lineTo(W, startY + W * slope);
-            ctx.stroke();
-          }
-          ctx.setLineDash([]);
-
-          // Draw cast shadow polygons
-          ctx.fillStyle = shadowFill;
-          ctx.beginPath();
-          ctx.moveTo(pts[0][0], pts[0][1]);
-          for (var k = 0; k < pts.length; k++) ctx.lineTo(pts[k][0], maxShadowY[k]);
-          for (var k2 = pts.length - 1; k2 >= 0; k2--) ctx.lineTo(pts[k2][0], pts[k2][1]);
-          ctx.closePath();
-          ctx.fill();
-
-          // Draw lunar terrain profile
-          ctx.fillStyle = terrainFill;
-          ctx.beginPath();
-          ctx.moveTo(0, H);
-          for (var t = 0; t < pts.length; t++) ctx.lineTo(pts[t][0], pts[t][1]);
-          ctx.lineTo(W, H);
-          ctx.closePath();
-          ctx.fill();
-
-          // Crisp ridge hairline
-          ctx.strokeStyle = ink;
-          ctx.lineWidth = 1.6;
-          ctx.beginPath();
-          for (var t2 = 0; t2 < pts.length; t2++) {
-            if (t2 === 0) ctx.moveTo(pts[t2][0], pts[t2][1]);
-            else ctx.lineTo(pts[t2][0], pts[t2][1]);
-          }
-          ctx.stroke();
-
-          // Highlight Connecting Ridge landing candidate marker
-          var sx = pts[siteIdx][0], sy = pts[siteIdx][1];
-          var clearance = maxShadowY[siteIdx] - sy;
-          var k3State = clearance >= 4 ? 'ILLUMINATED' : (clearance >= -10 ? 'PENUMBRA' : 'SHADOWED');
-
-          ctx.strokeStyle = accent;
-          ctx.lineWidth = 1;
-          ctx.beginPath();
-          ctx.moveTo(sx, 22);
-          ctx.lineTo(sx, sy);
-          ctx.stroke();
-
-          ctx.fillStyle = accent;
-          ctx.beginPath();
-          ctx.arc(sx, sy, 4.5, 0, Math.PI * 2);
-          ctx.fill();
-
-          // Technical labels inside canvas
-          ctx.fillStyle = ink;
-          ctx.font = '500 10px "IBM Plex Mono", monospace';
-          ctx.fillText('SITE CR-01 (89.5S)', sx - 58, 18);
-          ctx.fillStyle = muted;
-          ctx.fillText('SHACKLETON RIM', 16, H - 14);
-          ctx.fillText('DE GERLACHE BASIN', W - 134, H - 14);
-
-          var duty = Math.round((litCount / pts.length) * 100);
-          sliderVal.textContent = solarElevDeg.toFixed(2) + '\u00b0';
-          readout.textContent = 'el = ' + solarElevDeg.toFixed(2) + '\u00b0 \u00b7 lit = ' + duty + '%';
-          statusText.textContent = 'K3: ' + k3State;
-          statusDot.className = 'status-dot' + (k3State === 'ILLUMINATED' ? '' : (k3State === 'PENUMBRA' ? ' warn' : ' accent'));
-        } else {
-          meanAnom = (meanAnom + 0.015) % (Math.PI * 2);
-          var a = 158;
-          var b = a * Math.sqrt(1 - ecc * ecc);
-          var c = a * ecc;
-          var cx = W * 0.54;
-          var cy = H * 0.5;
-          var fx = cx - c;
-
-          // Principal axes
-          ctx.strokeStyle = muted;
-          ctx.lineWidth = 1;
-          ctx.setLineDash([3, 4]);
-          ctx.beginPath();
-          ctx.moveTo(24, cy); ctx.lineTo(W - 24, cy);
-          ctx.moveTo(fx, 20); ctx.lineTo(fx, H - 20);
-          ctx.stroke();
-          ctx.setLineDash([]);
-
-          // Orbit ellipse
-          ctx.strokeStyle = ink;
-          ctx.lineWidth = 1.4;
-          ctx.beginPath();
-          ctx.ellipse(cx, cy, a, b, 0, 0, Math.PI * 2);
-          ctx.stroke();
-
-          var E = solveKepler(meanAnom, ecc);
-          var bx = cx + a * Math.cos(E);
-          var by = cy + b * Math.sin(E);
-
-          // Radius vector
-          ctx.strokeStyle = accent;
-          ctx.lineWidth = 1.25;
-          ctx.beginPath();
-          ctx.moveTo(fx, cy);
-          ctx.lineTo(bx, by);
-          ctx.stroke();
-
-          // Focus star
-          ctx.fillStyle = ink;
-          ctx.beginPath();
-          ctx.arc(fx, cy, 5.5, 0, Math.PI * 2);
-          ctx.fill();
-
-          // Orbiting body
-          ctx.fillStyle = accent;
-          ctx.beginPath();
-          ctx.arc(bx, by, 4.5, 0, Math.PI * 2);
-          ctx.fill();
-
-          var nu = Math.atan2(by - cy, bx - fx);
-          var deg = Math.round(((nu * 180 / Math.PI) + 360) % 360);
-          sliderVal.textContent = ecc.toFixed(2);
-          readout.textContent = 'e = ' + ecc.toFixed(2) + ' \u00b7 nu = ' + String(deg).padStart(3, '0') + '\u00b0';
-          statusText.textContent = ecc < 0.15 ? 'NEAR-CIRCULAR' : 'ELLIPTICAL BOUND';
-          statusDot.className = 'status-dot';
-        }
-
-        requestAnimationFrame(render);
-      }
-      render();
-    })();
-
-    // Filterable Project Ledger
-    (function() {
-      var tabs = document.querySelectorAll('.filter-tab');
-      var rows = document.querySelectorAll('#project-ledger .ledger-row');
-      tabs.forEach(function(tab) {
-        tab.addEventListener('click', function() {
-          var cat = tab.getAttribute('data-filter');
-          tabs.forEach(function(t) { t.classList.toggle('active', t === tab); });
-          rows.forEach(function(r) {
-            var show = cat === 'all' || r.getAttribute('data-cat') === cat;
-            r.classList.toggle('is-hidden', !show);
-          });
-        });
-      });
-    })();
-
-    // Slide-Over Technical Dossier Drawer
-    (function() {
-      var DOSSIERS = {
-        shadowline: {
-          kicker: 'DOSSIER 01 / NASA SPACE APPS 2026',
-          title: 'SHADOWLINE 4.0',
-          subtitle: 'Lunar South-Pole Illumination and Decision-Sensitivity Navigator built for landing-site tradeoff analysis.',
-          metrics: [
-            ['DEM Resolution', '5 m/pixel LOLA'],
-            ['Ephemeris Source', 'JPL Horizons DE440'],
-            ['Shadow Logic', 'Kleene K3 (3-state)'],
-            ['Role', 'Project Lead']
-          ],
-          problem: 'Near 89.5 deg S on the Lunar South Pole, solar elevation rarely exceeds a few degrees. Small terrain differences between elevation models can flip a proposed landing site from usable sunlight to permanent shadow.',
-          bullets: [
-            'Compared paired 5 m/pixel LOLA Digital Elevation Models across the Shackleton-de Gerlache Connecting Ridge.',
-            'Modeled Mode A/B solar limb darkening and grazing horizon masks using JPL Horizons DE440 ephemeris geometry.',
-            'Encoded three-valued Kleene K3 states (illuminated, uncertain/penumbra, shadowed) so mission planners see where DEM disagreement changes the decision.',
-            'Compiled a full technical manuscript and defense deck documenting sensitivity bounds.'
-          ],
-          links: [
-            ['Open Orbit Lab', 'lab.html', false],
-            ['GitHub Profile', 'https://github.com/partofcosmos-site', true]
-          ]
-        },
-        pk13: {
-          kicker: 'DOSSIER 02 / IIT KHARAGPUR KRITI RISE',
-          title: 'PK13 Autonomous Robot',
-          subtitle: 'Six-week residential mechatronics cohort project built and demonstrated at the PRAVAH Science Fair (May to June 2026).',
-          metrics: [
-            ['Institution', 'IIT Kharagpur'],
-            ['Duration', '6 Weeks Residential'],
-            ['Team Size', '5 Members'],
-            ['Hardware', 'Arduino + IR/Ultrasonic']
-          ],
-          problem: 'Build a reliable small-scale autonomous rover capable of tracking high-contrast lines and avoiding physical obstacles under real lighting and surface friction variations.',
-          bullets: [
-            'Wired Arduino microcontroller control loops driving DC motors through an H-bridge driver stage.',
-            'Integrated infrared line-follower arrays with ultrasonic distance sensing for real-time obstacle avoidance.',
-            'Iterated sensor thresholds and mechanical mounting geometry during live bench testing ahead of the PRAVAH demonstration.',
-            'Gained hands-on baseline experience in circuit debugging, basic PCB layout concepts, and introductory 3D CAD.'
-          ],
-          links: [
-            ['Read Full CV', 'resume.html', false]
-          ]
-        },
-        bci: {
-          kicker: 'DOSSIER 03 / NYAS JUNIOR ACADEMY',
-          title: 'Hybrid BCI-EMG Prosthetic Arm',
-          subtitle: 'Systems concept study investigating sustainable, affordable actuation and sensing for prosthetic arms.',
-          metrics: [
-            ['Program', 'NYAS Junior Academy'],
-            ['Timeline', 'Oct to Nov 2026'],
-            ['Scope', 'Concept & Architecture'],
-            ['Focus', 'Hybrid EEG-EMG + FEA']
-          ],
-          problem: 'Commercial myoelectric prosthetics remain cost-prohibitive for most amputees, while single-modality low-cost sensors suffer from motion artifacts and limited grasp reliability.',
-          bullets: [
-            'Scoped strictly as an early-stage student systems design and brainstorming study rather than clinical hardware research.',
-            'Mapped how combining residual-limb surface EMG with simple EEG intent triggers could reduce false actuation.',
-            'Evaluated tendon-driven mechanical linkages, lightweight polymer geometry in basic 3D CAD, and conceptual FEA load paths.'
-          ],
-          links: [
-            ['Read Full CV', 'resume.html', false]
-          ]
-        },
-        astrometry: {
-          kicker: 'DOSSIER 04 / CITIZEN ASTRONOMY & GAAC',
-          title: 'Pan-STARRS Astrometry (XY25_p10)',
-          subtitle: 'Asteroid plate-solving and Minor Planet Center report compilation alongside GAAC 2026 Honors (#48).',
-          metrics: [
-            ['Observatory Code', 'F51 (Pan-STARRS)'],
-            ['Catalog', 'Gaia-DR1'],
-            ['Report Output', '3 Candidates, 12 Obs'],
-            ['GAAC 2026', 'Honors, Team #48']
-          ],
-          problem: 'Separating genuine moving main-belt or near-Earth candidates from hot pixels, cosmic rays, and catalog stars in multi-epoch wide-field FITS frames.',
-          bullets: [
-            'Performed astrometric data reduction and blink inspection on Pan-STARRS FITS image sets in Astrometrica.',
-            'Calibrated plate solutions against the Gaia-DR1 reference star catalog.',
-            'Compiled verified 80-column MPCReport observations for candidates XY25001, XY25002, and XY25003 (12 total observations).'
-          ],
-          links: [
-            ['Open Orbit Lab', 'lab.html', false]
-          ]
-        },
-        systems: {
-          kicker: 'DOSSIER 05 / SYSTEMS & OPEN WEB TOOLS',
-          title: 'DualPlane Utilities & Savantix',
-          subtitle: 'Lightweight student web apps on Cloudflare Pages paired with cross-device Windows and Android productivity tools.',
-          metrics: [
-            ['Web Hosting', 'Cloudflare Pages'],
-            ['Android Tools', 'InkGlass & CTRL Dock'],
-            ['Study App', 'Savantix'],
-            ['Cost to Users', 'Free / Open']
-          ],
-          problem: 'Most student study dashboards and cross-device screen tools are bloated, subscription-locked, or slow on budget hardware.',
-          bullets: [
-            'Built and deployed Savantix (savantix.pages.dev) and Part of Cosmos (partofcosmos.pages.dev) as fast static web apps on Cloudflare Pages.',
-            'Developed InkGlass (lightweight Android screen-overlay utility) and CTRL Dock (quick-access control dock) with recorded working demos.',
-            'Maintained local automation scripts connecting Windows 11 and Android devices for rapid daily workflow execution.'
-          ],
-          links: [
-            ['Savantix Live', 'https://savantix.pages.dev', true],
-            ['Part of Cosmos', 'https://partofcosmos.pages.dev', true],
-            ['InkGlass Demo', 'https://youtu.be/bj-wsxIV78g', true],
-            ['CTRL Dock Demo', 'https://youtu.be/xkql0yZc9rg', true]
-          ]
-        },
-        books: {
-          kicker: 'DOSSIER 06 / INDEPENDENT PUBLISHING',
-          title: 'The Olympiad Biologist',
-          subtitle: 'Quantitative Biophysics, Cellular Kinetics & Modeling for IBO, USABO & Olympiad Competitions.',
-          metrics: [
-            ['Length', '237 Pages'],
-            ['Formats', 'Hardcover, Paperback, Kindle'],
-            ['Published', 'Nov 2026 (Amazon KDP)'],
-            ['Channel', '@part_of_cosmos']
-          ],
-          problem: 'High-school olympiad biology resources often emphasize memorization over quantitative biophysics, transport equations, and kinetic modeling.',
-          bullets: [
-            'Authored and self-typeset a 237-page quantitative study volume published across Hardcover, Paperback, and Kindle on Amazon KDP.',
-            'Cataloged alongside 12 additional open student study publications on partofcosmos.pages.dev.',
-            'Complemented with physics and engineering walkthroughs on YouTube (@part_of_cosmos).'
-          ],
-          links: [
-            ['Amazon Author Page', 'https://www.amazon.com/author/partofcosmos', true],
-            ['Part of Cosmos', 'https://partofcosmos.pages.dev', true],
-            ['YouTube Channel', 'https://youtube.com/@part_of_cosmos', true]
-          ]
-        }
-      };
-
-      var drawer = document.getElementById('dossier-drawer');
-      var backdrop = document.getElementById('drawer-backdrop');
-      var body = document.getElementById('drawer-body');
-      var kicker = document.getElementById('drawer-kicker');
-      var closeBtn = document.getElementById('drawer-close');
-
-      function openDossier(key) {
-        var d = DOSSIERS[key];
-        if (!d) return;
-        kicker.textContent = d.kicker;
-        var metricsHtml = d.metrics.map(function(m) {
-          return '<div class="drawer-metric"><div class="mono-tag">' + m[0] + '</div><div class="mono-val" style="margin-top:4px;">' + m[1] + '</div></div>';
-        }).join('');
-        var bulletsHtml = d.bullets.map(function(b) { return '<li>' + b + '</li>'; }).join('');
-        var linksHtml = d.links.map(function(l) {
-          var target = l[2] ? ' target="_blank" rel="noreferrer"' : '';
-          return '<a href="' + l[1] + '"' + target + ' class="btn-hairline">' + l[0] + ' &rarr;</a>';
-        }).join('');
-
-        body.innerHTML =
-          '<div><h2 class="drawer-title" id="drawer-title">' + d.title + '</h2><p class="drawer-subtitle" style="margin-top:8px;">' + d.subtitle + '</p></div>' +
-          '<div class="drawer-metrics">' + metricsHtml + '</div>' +
-          '<div class="drawer-section"><h4>PROBLEM &amp; CONSTRAINT</h4><p>' + d.problem + '</p></div>' +
-          '<div class="drawer-section"><h4>VERIFIED EXECUTION</h4><ul>' + bulletsHtml + '</ul></div>' +
-          '<div class="drawer-links">' + linksHtml + '</div>';
-
-        drawer.classList.add('open');
-        backdrop.classList.add('open');
-        drawer.setAttribute('aria-hidden', 'false');
-        backdrop.setAttribute('aria-hidden', 'false');
-        closeBtn.focus();
-      }
-
-      function closeDossier() {
-        drawer.classList.remove('open');
-        backdrop.classList.remove('open');
-        drawer.setAttribute('aria-hidden', 'true');
-        backdrop.setAttribute('aria-hidden', 'true');
-      }
-
-      document.querySelectorAll('.dossier-trigger').forEach(function(btn) {
-        btn.addEventListener('click', function() { openDossier(btn.getAttribute('data-dossier')); });
-      });
-      closeBtn.addEventListener('click', closeDossier);
-      backdrop.addEventListener('click', closeDossier);
-      document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && drawer.classList.contains('open')) closeDossier();
-      });
     })();
   </script>
   <script type="module" src="/cosmos-rambler/rambler-widget.js" data-ws="wss://cosmos-rambler.partofcosmmos.workers.dev/ws/rambler" data-fallback-url="https://dualplane-groq-dict.partofcosmmos.workers.dev" data-lang="en-IN"></script>

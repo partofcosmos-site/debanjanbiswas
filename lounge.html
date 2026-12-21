@@ -1,43 +1,38 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="paper">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lounge | Debanjan Biswas</title>
-  <meta name="description" content="Personal science-fiction cinema and anime archive by Debanjan Biswas.">
+  <meta name="description" content="Personal cinema and anime archive.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>
     (function(){
       var t = localStorage.getItem('db_theme');
-      if (t === 'graphite' || t === 'paper') document.documentElement.setAttribute('data-theme', t);
+      if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
     })();
   </script>
 </head>
-<body class="editorial-page">
+<body>
 
   <header class="site-header">
-    <div class="nav-container">
-      <a href="index.html" class="brand-mark">
-        <span class="brand-monogram">DB</span>
-        <span class="brand-name">Debanjan Biswas</span>
-      </a>
-      <nav class="desktop-menu" aria-label="Primary">
-        <a href="index.html" class="nav-link">Index</a>
-        <a href="lab.html" class="nav-link">Orbit Lab</a>
-        <a href="resources.html" class="nav-link">Reading</a>
-        <a href="resume.html" class="nav-link">CV</a>
-        <a href="contact.html" class="nav-link">Contact</a>
-      </nav>
-      <div class="nav-actions">
-        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch color theme">
-          <span class="theme-dot"></span>
-          <span id="theme-label">Paper</span>
+    <div class="nav-container wide">
+      <a href="index.html" class="brand-mark">Debanjan Biswas</a>
+      <div class="nav-right">
+        <nav class="desktop-menu" aria-label="Primary">
+          <a href="lab.html" class="nav-link">Orbit Lab</a>
+          <a href="resources.html" class="nav-link">Reading</a>
+          <a href="resume.html" class="nav-link">CV</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         </button>
         <button type="button" class="mobile-toggle" aria-label="Toggle Menu">
-          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24">
             <path stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"></path>
           </svg>
         </button>
@@ -45,7 +40,7 @@
     </div>
     <div class="mobile-menu">
       <nav>
-        <a href="index.html" class="mobile-nav-link">Index</a>
+        <a href="index.html" class="mobile-nav-link">Home</a>
         <a href="lab.html" class="mobile-nav-link">Orbit Lab</a>
         <a href="resources.html" class="mobile-nav-link">Reading</a>
         <a href="resume.html" class="mobile-nav-link">CV</a>
@@ -53,11 +48,10 @@
       </nav>
     </div>
   </header>
-  <main class="editorial-shell">
-    <section class="page-intro">
-      <span class="mono-tag">PERSONAL ARCHIVE</span>
+  <main class="page-shell wide">
+    <section class="intro" style="margin-bottom: 24px;">
       <h1>Lounge</h1>
-      <p>A personal catalog of science-fiction films and anime I keep on the side, outside of physics and hardware work.</p>
+      <p>Science-fiction cinema and anime archive.</p>
     </section>
 <div class="lounge-controls-container" style="grid-template-cols: 1fr; margin-bottom: 2rem;">
         <!-- Search & Filter Tab Row -->
@@ -89,15 +83,15 @@
           <span style="font-family: var(--font-mono); font-size: 0.85rem; letter-spacing: 0.05em; color: var(--accent-indigo); text-align: center; max-width: 320px;">Aligning spacetime grids... Loading curated gallery via public API</span>
         </div>
       </div>
-    
   </main>
 
   <footer class="site-footer">
-    <div class="footer-inner">
+    <div class="footer-inner wide">
       <span>&copy; <span id="year-placeholder">2026</span> Debanjan Biswas</span>
       <div class="footer-links">
-        <span>PHYSICS &middot; ROBOTICS &middot; OPEN SOFTWARE</span>
-        <a href="lounge.html">Lounge</a>
+        <a href="index.html">Home</a>
+        <a href="lab.html">Orbit Lab</a>
+        <a href="resources.html">Reading</a>
         <a href="resume.html">CV</a>
       </div>
     </div>
@@ -109,18 +103,11 @@
     (function() {
       var root = document.documentElement;
       var btn = document.getElementById('theme-toggle');
-      var lbl = document.getElementById('theme-label');
-      function syncLabel() {
-        var cur = root.getAttribute('data-theme') || 'paper';
-        if (lbl) lbl.textContent = cur === 'paper' ? 'Paper' : 'Graphite';
-      }
-      syncLabel();
       if (btn) {
         btn.addEventListener('click', function() {
-          var next = (root.getAttribute('data-theme') || 'paper') === 'paper' ? 'graphite' : 'paper';
+          var next = (root.getAttribute('data-theme') || 'light') === 'light' ? 'dark' : 'light';
           root.setAttribute('data-theme', next);
           localStorage.setItem('db_theme', next);
-          syncLabel();
         });
       }
     })();
